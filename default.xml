@@ -1,0 +1,985 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<manifest>
+  <remote name="github" fetch="https://github.com/" review="https://github.com/" />
+  <remote name="aosp" fetch="https://android.googlesource.com/" review="https://android.googlesource.com/" />
+  <default remote="github" revision="android16-rockchip" sync-c="true" />
+  <project path="RKDocs/android" name="TinkerBoard-Android/rockchip-android-docs-android" />
+  <project path="art" name="TinkerBoard-Android/rockchip-android-art" />
+  <project path="bionic" name="TinkerBoard-Android/rockchip-android-bionic" />
+  <project path="bootable/deprecated-ota" name="TinkerBoard-Android/rockchip-android-bootable-deprecated-ota" />
+  <project path="bootable/libbootloader" name="TinkerBoard-Android/rockchip-android-bootable-libbootloader" />
+  <project path="bootable/recovery" name="TinkerBoard-Android/rockchip-android-bootable-recovery" />
+  <project path="bootable/recovery/mtdutils" name="TinkerBoard-Android/rockchip-android-bootable-recovery-mtd_utils" />
+  <project path="bootable/recovery/pcba_core" name="TinkerBoard-Android/rockchip-android-external-rk-pcba-test" />
+  <project path="bootable/recovery/rkupdate" name="TinkerBoard-Android/rockchip-android-bootable-recovery-rk_update" />
+  <project path="bootable/recovery/rkutility" name="TinkerBoard-Android/rockchip-android-bootable-recovery-rk_utility" />
+  <project path="build/bazel" name="TinkerBoard-Android/rockchip-android-build-bazel">
+    <linkfile src="bazel.WORKSPACE" dest="WORKSPACE" />
+    <linkfile src="bazel.BUILD" dest="BUILD" />
+  </project>
+  <project path="build/bazel_common_rules" name="TinkerBoard-Android/rockchip-android-build-bazel_common_rules" />
+  <project path="build/blueprint" name="TinkerBoard-Android/rockchip-android-build-blueprint" />
+  <project path="build/make" name="TinkerBoard-Android/rockchip-android-build">
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
+  <project path="build/pesto" name="TinkerBoard-Android/rockchip-android-build-pesto" />
+  <project path="build/release" name="TinkerBoard-Android/rockchip-android-build-release" />
+  <project path="build/soong" name="TinkerBoard-Android/rockchip-android-build-soong">
+    <linkfile src="root.bp" dest="Android.bp" />
+    <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
+  </project>
+  <project path="cts" name="platform/cts" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="dalvik" name="TinkerBoard-Android/rockchip-android-dalvik" />
+  <project path="developers/build" name="TinkerBoard-Android/rockchip-android-developers-build" />
+  <project path="developers/samples/android" name="TinkerBoard-Android/rockchip-android-developers-samples-android" />
+  <project path="development" name="platform/development" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="device/amlogic/yukawa" name="TinkerBoard-Android/rockchip-android-device-amlogic-yukawa" />
+  <project path="device/asus/common" name="TinkerBoard-Android/rockchip-android-device-asus-common" />
+  <project path="device/asus/tinker_board_3" name="TinkerBoard-Android/rockchip-android-device-asus-tinker_board_3" />
+  <project path="device/common" name="TinkerBoard-Android/rockchip-android-device-common" />
+  <project path="device/generic/arm64" name="TinkerBoard-Android/rockchip-android-device-generic-arm64" />
+  <project path="device/generic/armv7-a-neon" name="TinkerBoard-Android/rockchip-android-device-generic-armv7-a-neon" />
+  <project path="device/generic/art" name="TinkerBoard-Android/rockchip-android-device-generic-art" />
+  <project path="device/generic/car" name="TinkerBoard-Android/rockchip-android-device-generic-car" />
+  <project path="device/generic/common" name="TinkerBoard-Android/rockchip-android-device-generic-common" />
+  <project path="device/generic/goldfish" name="TinkerBoard-Android/rockchip-android-device-generic-goldfish" />
+  <project path="device/generic/goldfish-opengl" name="TinkerBoard-Android/rockchip-android-device-generic-goldfish-opengl" />
+  <project path="device/generic/x86" name="TinkerBoard-Android/rockchip-android-device-generic-x86" />
+  <project path="device/generic/x86_64" name="TinkerBoard-Android/rockchip-android-device-generic-x86_64" />
+  <project path="device/google/atv" name="TinkerBoard-Android/rockchip-android-device-google-atv" />
+  <project path="device/google/contexthub" name="TinkerBoard-Android/rockchip-android-device-google-contexthub" />
+  <project path="device/google/cuttlefish" name="TinkerBoard-Android/rockchip-android-device-google-cuttlefish" />
+  <project path="device/google/cuttlefish_prebuilts" name="device/google/cuttlefish_prebuilts" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="device/google/cuttlefish_vmm" name="device/google/cuttlefish_vmm" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="device/google/trout" name="device/google/trout" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="device/linaro/hikey" name="TinkerBoard-Android/rockchip-android-device-linaro-hikey" />
+  <project path="device/rockchip/rockchip_generic" name="TinkerBoard-Android/rockchip-android-device-rockchip-rockchip_generic" />
+  <project path="device/rockchip/sys_sepolicy" name="TinkerBoard-Android/rockchip-android-device-rockchip-sepolicy" />
+  <project path="device/sample" name="TinkerBoard-Android/rockchip-android-device-sample" />
+  <project path="docker_builder" name="TinkerBoard-Android/DevOps-docker_builder" />
+  <project path="external/AFLplusplus" name="TinkerBoard-Android/rockchip-android-external-AFLplusplus" />
+  <project path="external/ComputeLibrary" name="TinkerBoard-Android/rockchip-android-external-ComputeLibrary" />
+  <project path="external/FP16" name="TinkerBoard-Android/rockchip-android-external-FP16" />
+  <project path="external/FXdiv" name="TinkerBoard-Android/rockchip-android-external-FXdiv" />
+  <project path="external/MPAndroidChart" name="TinkerBoard-Android/rockchip-android-external-MPAndroidChart" />
+  <project path="external/OpenCL-CLHPP" name="TinkerBoard-Android/rockchip-android-external-OpenCL-CLHPP" />
+  <project path="external/OpenCL-CTS" name="TinkerBoard-Android/rockchip-android-external-OpenCL-CTS" />
+  <project path="external/OpenCL-Headers" name="TinkerBoard-Android/rockchip-android-external-OpenCL-Headers" />
+  <project path="external/OpenCL-ICD-Loader" name="TinkerBoard-Android/rockchip-android-external-OpenCL-ICD-Loader" />
+  <project path="external/OpenCSD" name="TinkerBoard-Android/rockchip-android-external-OpenCSD" />
+  <project path="external/TestParameterInjector" name="TinkerBoard-Android/rockchip-android-external-TestParameterInjector" />
+  <project path="external/XNNPACK" name="TinkerBoard-Android/rockchip-android-external-XNNPACK" />
+  <project path="external/aac" name="TinkerBoard-Android/rockchip-android-external-aac" />
+  <project path="external/abseil-cpp" name="TinkerBoard-Android/rockchip-android-external-abseil-cpp" />
+  <project path="external/accessibility-test-framework" name="TinkerBoard-Android/rockchip-android-external-accessibility-test-framework" />
+  <project path="external/accompanist" name="TinkerBoard-Android/rockchip-android-external-accompanist" />
+  <project path="external/android-key-attestation" name="TinkerBoard-Android/rockchip-android-external-android-key-attestation" />
+  <project path="external/android-nn-driver" name="TinkerBoard-Android/rockchip-android-external-android-nn-driver" />
+  <project path="external/android_onboarding" name="TinkerBoard-Android/rockchip-android-external-android_onboarding" />
+  <project path="external/androidplot" name="TinkerBoard-Android/rockchip-android-external-androidplot" />
+  <project path="external/angle" name="platform/external/angle" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/anonymous-counting-tokens" name="TinkerBoard-Android/rockchip-android-external-anonymous-counting-tokens" />
+  <project path="external/antlr" name="TinkerBoard-Android/rockchip-android-external-antlr" />
+  <project path="external/apache-commons-bcel" name="TinkerBoard-Android/rockchip-android-external-apache-commons-bcel" />
+  <project path="external/apache-commons-compress" name="TinkerBoard-Android/rockchip-android-external-apache-commons-compress" />
+  <project path="external/apache-commons-io" name="TinkerBoard-Android/rockchip-android-external-apache-commons-io" />
+  <project path="external/apache-commons-lang" name="TinkerBoard-Android/rockchip-android-external-apache-commons-lang" />
+  <project path="external/apache-commons-math" name="TinkerBoard-Android/rockchip-android-external-apache-commons-math" />
+  <project path="external/apache-harmony" name="TinkerBoard-Android/rockchip-android-external-apache-harmony" />
+  <project path="external/apache-http" name="TinkerBoard-Android/rockchip-android-external-apache-http" />
+  <project path="external/apache-velocity-engine" name="TinkerBoard-Android/rockchip-android-external-apache-velocity-engine" />
+  <project path="external/apache-xml" name="TinkerBoard-Android/rockchip-android-external-apache-xml" />
+  <project path="external/arm-neon-tests" name="TinkerBoard-Android/rockchip-android-external-arm-neon-tests" />
+  <project path="external/arm-optimized-routines" name="TinkerBoard-Android/rockchip-android-external-arm-optimized-routines" />
+  <project path="external/arm-trusted-firmware" name="TinkerBoard-Android/rockchip-android-external-arm-trusted-firmware" />
+  <project path="external/armnn" name="TinkerBoard-Android/rockchip-android-external-armnn" />
+  <project path="external/auto" name="TinkerBoard-Android/rockchip-android-external-auto" />
+  <project path="external/autotest" name="TinkerBoard-Android/rockchip-android-external-autotest" />
+  <project path="external/avb" name="TinkerBoard-Android/rockchip-android-external-avb" />
+  <project path="external/aws-crt-java" name="TinkerBoard-Android/rockchip-android-external-aws-crt-java" />
+  <project path="external/aws-eventstream-java" name="TinkerBoard-Android/rockchip-android-external-aws-eventstream-java" />
+  <project path="external/aws-sdk-java-v2" name="TinkerBoard-Android/rockchip-android-external-aws-sdk-java-v2" />
+  <project path="external/bazel-skylib" name="TinkerBoard-Android/rockchip-android-external-bazel-skylib" />
+  <project path="external/bazelbuild-kotlin-rules" name="TinkerBoard-Android/rockchip-android-external-bazelbuild-kotlin-rules" />
+  <project path="external/bazelbuild-platforms" name="TinkerBoard-Android/rockchip-android-external-bazelbuild-platforms" />
+  <project path="external/bazelbuild-remote-apis" name="TinkerBoard-Android/rockchip-android-external-bazelbuild-remote-apis" />
+  <project path="external/bazelbuild-rules_android" name="TinkerBoard-Android/rockchip-android-external-bazelbuild-rules_android" />
+  <project path="external/bazelbuild-rules_cc" name="TinkerBoard-Android/rockchip-android-external-bazelbuild-rules_cc" />
+  <project path="external/bazelbuild-rules_go" name="TinkerBoard-Android/rockchip-android-external-bazelbuild-rules_go" />
+  <project path="external/bazelbuild-rules_java" name="TinkerBoard-Android/rockchip-android-external-bazelbuild-rules_java" />
+  <project path="external/bazelbuild-rules_license" name="TinkerBoard-Android/rockchip-android-external-bazelbuild-rules_license" />
+  <project path="external/bazelbuild-rules_python" name="TinkerBoard-Android/rockchip-android-external-bazelbuild-rules_python" />
+  <project path="external/bazelbuild-rules_rust" name="TinkerBoard-Android/rockchip-android-external-bazelbuild-rules_rust" />
+  <project path="external/bazelbuild-rules_testing" name="TinkerBoard-Android/rockchip-android-external-bazelbuild-rules_testing" />
+  <project path="external/bc" name="TinkerBoard-Android/rockchip-android-external-bc" />
+  <project path="external/bcc" name="TinkerBoard-Android/rockchip-android-external-bcc" />
+  <project path="external/blktrace" name="TinkerBoard-Android/rockchip-android-external-blktrace" />
+  <project path="external/boringssl" name="TinkerBoard-Android/rockchip-android-external-boringssl" />
+  <project path="external/bouncycastle" name="TinkerBoard-Android/rockchip-android-external-bouncycastle" />
+  <project path="external/bpftool" name="TinkerBoard-Android/rockchip-android-external-bpftool" />
+  <project path="external/brotli" name="TinkerBoard-Android/rockchip-android-external-brotli" />
+  <project path="external/bsdiff" name="TinkerBoard-Android/rockchip-android-external-bsdiff" />
+  <project path="external/busybox" name="TinkerBoard-Android/rockchip-android-android-external-busybox" />
+  <project path="external/bzip2" name="TinkerBoard-Android/rockchip-android-external-bzip2" />
+  <project path="external/caliper" name="TinkerBoard-Android/rockchip-android-external-caliper" />
+  <project path="external/capstone" name="TinkerBoard-Android/rockchip-android-external-capstone" />
+  <project path="external/cblas" name="TinkerBoard-Android/rockchip-android-external-cblas" />
+  <project path="external/cbor-java" name="TinkerBoard-Android/rockchip-android-external-cbor-java" />
+  <project path="external/chromium-crossbench" name="TinkerBoard-Android/rockchip-android-external-chromium-crossbench" />
+  <project path="external/chromium-trace" name="TinkerBoard-Android/rockchip-android-external-chromium-trace" />
+  <project path="external/chromium-webview" name="platform/external/chromium-webview" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/chromiumos-config" name="platform/external/chromiumos-config" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/clang" name="TinkerBoard-Android/rockchip-android-external-clang" />
+  <project path="external/cldr" name="TinkerBoard-Android/rockchip-android-external-cldr" />
+  <project path="external/clpeak" name="TinkerBoard-Android/rockchip-android-external-clpeak" />
+  <project path="external/cn-cbor" name="TinkerBoard-Android/rockchip-android-external-cn-cbor" />
+  <project path="external/compiler-rt" name="TinkerBoard-Android/rockchip-android-external-compiler-rt" />
+  <project path="external/connectedappssdk" name="TinkerBoard-Android/rockchip-android-external-connectedappssdk" />
+  <project path="external/conscrypt" name="TinkerBoard-Android/rockchip-android-external-conscrypt" />
+  <project path="external/coreboot" name="TinkerBoard-Android/rockchip-android-external-coreboot" />
+  <project path="external/cpu_features" name="TinkerBoard-Android/rockchip-android-external-cpu_features" />
+  <project path="external/cpuinfo" name="TinkerBoard-Android/rockchip-android-external-cpuinfo" />
+  <project path="external/crcalc" name="TinkerBoard-Android/rockchip-android-external-crcalc" />
+  <project path="external/cronet" name="platform/external/cronet" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/crosvm" name="TinkerBoard-Android/rockchip-android-external-crosvm" />
+  <project path="external/curl" name="TinkerBoard-Android/rockchip-android-external-curl" />
+  <project path="external/dagger2" name="TinkerBoard-Android/rockchip-android-external-dagger2" />
+  <project path="external/deqp" name="platform/external/deqp" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/deqp-deps/SPIRV-Headers" name="TinkerBoard-Android/rockchip-android-external-deqp-deps-SPIRV-Headers" />
+  <project path="external/deqp-deps/SPIRV-Tools" name="TinkerBoard-Android/rockchip-android-external-deqp-deps-SPIRV-Tools" />
+  <project path="external/deqp-deps/amber" name="TinkerBoard-Android/rockchip-android-external-deqp-deps-amber" />
+  <project path="external/deqp-deps/glslang" name="TinkerBoard-Android/rockchip-android-external-deqp-deps-glslang" />
+  <project path="external/dexmaker" name="TinkerBoard-Android/rockchip-android-external-dexmaker" />
+  <project path="external/dlmalloc" name="TinkerBoard-Android/rockchip-android-external-dlmalloc" />
+  <project path="external/dng_sdk" name="TinkerBoard-Android/rockchip-android-external-dng_sdk" />
+  <project path="external/dnsmasq" name="TinkerBoard-Android/rockchip-android-external-dnsmasq" />
+  <project path="external/doclava" name="TinkerBoard-Android/rockchip-android-external-doclava" />
+  <project path="external/dokka" name="TinkerBoard-Android/rockchip-android-external-dokka" />
+  <project path="external/double-conversion" name="TinkerBoard-Android/rockchip-android-external-double-conversion" />
+  <project path="external/downloader" name="TinkerBoard-Android/rockchip-android-external-downloader" />
+  <project path="external/drm_hwcomposer" name="TinkerBoard-Android/rockchip-android-external-drm_hwcomposer" />
+  <project path="external/dtc" name="TinkerBoard-Android/rockchip-android-external-dtc" />
+  <project path="external/dynamic_depth" name="TinkerBoard-Android/rockchip-android-external-dynamic_depth" />
+  <project path="external/e2fsprogs" name="TinkerBoard-Android/rockchip-android-external-e2fsprogs" />
+  <project path="external/easymock" name="TinkerBoard-Android/rockchip-android-external-easymock" />
+  <project path="external/edid-decode" name="TinkerBoard-Android/rockchip-android-external-edid-decode" />
+  <project path="external/eigen" name="TinkerBoard-Android/rockchip-android-external-eigen" />
+  <project path="external/elfutils" name="TinkerBoard-Android/rockchip-android-external-elfutils" />
+  <project path="external/emboss" name="TinkerBoard-Android/rockchip-android-external-emboss" />
+  <project path="external/emma" name="TinkerBoard-Android/rockchip-android-external-emma" />
+  <project path="external/erofs-utils" name="TinkerBoard-Android/rockchip-android-external-erofs-utils" />
+  <project path="external/error_prone" name="TinkerBoard-Android/rockchip-android-external-error_prone" />
+  <project path="external/escapevelocity" name="TinkerBoard-Android/rockchip-android-external-escapevelocity" />
+  <project path="external/ethtool" name="TinkerBoard-Android/rockchip-android-external-ethtool" />
+  <project path="external/executorch" name="TinkerBoard-Android/rockchip-android-external-executorch" />
+  <project path="external/exfatprogs" name="TinkerBoard-Android/rockchip-android-external-exfatprogs" />
+  <project path="external/exoplayer" name="TinkerBoard-Android/rockchip-android-external-exoplayer" />
+  <project path="external/expat" name="TinkerBoard-Android/rockchip-android-external-expat" />
+  <project path="external/f2fs-tools" name="TinkerBoard-Android/rockchip-android-external-f2fs-tools" />
+  <project path="external/fastrpc" name="TinkerBoard-Android/rockchip-android-external-fastrpc" />
+  <project path="external/fbjni" name="TinkerBoard-Android/rockchip-android-external-fbjni" />
+  <project path="external/fdlibm" name="TinkerBoard-Android/rockchip-android-external-fdlibm" />
+  <project path="external/fec" name="TinkerBoard-Android/rockchip-android-external-fec" />
+  <project path="external/federated-compute" name="TinkerBoard-Android/rockchip-android-external-federated-compute" />
+  <project path="external/fft2d" name="TinkerBoard-Android/rockchip-android-external-fft2d" />
+  <project path="external/fhir/spec/r4" name="TinkerBoard-Android/rockchip-android-external-fhir-spec-r4" />
+  <project path="external/firebase-messaging" name="TinkerBoard-Android/rockchip-android-external-firebase-messaging" />
+  <project path="external/flac" name="TinkerBoard-Android/rockchip-android-external-flac" />
+  <project path="external/flashrom" name="TinkerBoard-Android/rockchip-android-external-flashrom" />
+  <project path="external/flatbuffers" name="TinkerBoard-Android/rockchip-android-external-flatbuffers" />
+  <project path="external/fmtlib" name="TinkerBoard-Android/rockchip-android-external-fmtlib" />
+  <project path="external/fonttools" name="TinkerBoard-Android/rockchip-android-external-fonttools" />
+  <project path="external/freetype" name="TinkerBoard-Android/rockchip-android-external-freetype" />
+  <project path="external/fsck_msdos" name="TinkerBoard-Android/rockchip-android-external-fsck_msdos" />
+  <project path="external/fsverity-utils" name="TinkerBoard-Android/rockchip-android-external-fsverity-utils" />
+  <project path="external/gemmlowp" name="TinkerBoard-Android/rockchip-android-external-gemmlowp" />
+  <project path="external/geojson-jackson" name="TinkerBoard-Android/rockchip-android-external-geojson-jackson" />
+  <project path="external/geonames" name="TinkerBoard-Android/rockchip-android-external-geonames" />
+  <project path="external/gflags" name="TinkerBoard-Android/rockchip-android-external-gflags" />
+  <project path="external/giflib" name="TinkerBoard-Android/rockchip-android-external-giflib" />
+  <project path="external/glide" name="TinkerBoard-Android/rockchip-android-external-glide" />
+  <project path="external/gmmlib" name="TinkerBoard-Android/rockchip-android-external-gmmlib" />
+  <project path="external/go-cmp" name="TinkerBoard-Android/rockchip-android-external-go-cmp" />
+  <project path="external/golang-protobuf" name="TinkerBoard-Android/rockchip-android-external-golang-protobuf" />
+  <project path="external/google-auth-library-java" name="platform/external/google-auth-library-java" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/google-benchmark" name="TinkerBoard-Android/rockchip-android-external-google-benchmark" />
+  <project path="external/google-breakpad" name="platform/external/google-breakpad" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/google-cloud-java" name="TinkerBoard-Android/rockchip-android-external-google-cloud-java" />
+  <project path="external/google-fonts/arbutus-slab" name="TinkerBoard-Android/rockchip-android-external-google-fonts-arbutus-slab" />
+  <project path="external/google-fonts/arvo" name="TinkerBoard-Android/rockchip-android-external-google-fonts-arvo" />
+  <project path="external/google-fonts/barlow" name="TinkerBoard-Android/rockchip-android-external-google-fonts-barlow" />
+  <project path="external/google-fonts/big-shoulders-text" name="TinkerBoard-Android/rockchip-android-external-google-fonts-big-shoulders-text" />
+  <project path="external/google-fonts/carrois-gothic-sc" name="TinkerBoard-Android/rockchip-android-external-google-fonts-carrois-gothic-sc" />
+  <project path="external/google-fonts/coming-soon" name="TinkerBoard-Android/rockchip-android-external-google-fonts-coming-soon" />
+  <project path="external/google-fonts/cutive-mono" name="TinkerBoard-Android/rockchip-android-external-google-fonts-cutive-mono" />
+  <project path="external/google-fonts/dancing-script" name="TinkerBoard-Android/rockchip-android-external-google-fonts-dancing-script" />
+  <project path="external/google-fonts/fraunces" name="TinkerBoard-Android/rockchip-android-external-google-fonts-fraunces" />
+  <project path="external/google-fonts/karla" name="TinkerBoard-Android/rockchip-android-external-google-fonts-karla" />
+  <project path="external/google-fonts/lato" name="TinkerBoard-Android/rockchip-android-external-google-fonts-lato" />
+  <project path="external/google-fonts/lustria" name="TinkerBoard-Android/rockchip-android-external-google-fonts-lustria" />
+  <project path="external/google-fonts/rubik" name="TinkerBoard-Android/rockchip-android-external-google-fonts-rubik" />
+  <project path="external/google-fonts/source-sans-pro" name="TinkerBoard-Android/rockchip-android-external-google-fonts-source-sans-pro" />
+  <project path="external/google-fonts/zilla-slab" name="TinkerBoard-Android/rockchip-android-external-google-fonts-zilla-slab" />
+  <project path="external/google-fruit" name="TinkerBoard-Android/rockchip-android-external-google-fruit" />
+  <project path="external/google-java-format" name="TinkerBoard-Android/rockchip-android-external-google-java-format" />
+  <project path="external/google-smali" name="TinkerBoard-Android/rockchip-android-external-google-smali" />
+  <project path="external/google-styleguide" name="TinkerBoard-Android/rockchip-android-external-google-styleguide" />
+  <project path="external/googleapis" name="TinkerBoard-Android/rockchip-android-external-googleapis" />
+  <project path="external/googletest" name="TinkerBoard-Android/rockchip-android-external-googletest" />
+  <project path="external/gptfdisk" name="TinkerBoard-Android/rockchip-android-external-gptfdisk" />
+  <project path="external/grpc-grpc" name="TinkerBoard-Android/rockchip-android-external-grpc-grpc" />
+  <project path="external/grpc-grpc-java" name="TinkerBoard-Android/rockchip-android-external-grpc-grpc-java" />
+  <project path="external/gsc-utils" name="TinkerBoard-Android/rockchip-android-external-gsc-utils" />
+  <project path="external/gson" name="TinkerBoard-Android/rockchip-android-external-gson" />
+  <project path="external/gturri-aXMLRPC" name="TinkerBoard-Android/rockchip-android-external-gturri-aXMLRPC" />
+  <project path="external/gturri-jISO8601" name="TinkerBoard-Android/rockchip-android-external-gturri-jISO8601" />
+  <project path="external/guava" name="TinkerBoard-Android/rockchip-android-external-guava" />
+  <project path="external/guice" name="TinkerBoard-Android/rockchip-android-external-guice" />
+  <project path="external/gwp_asan" name="TinkerBoard-Android/rockchip-android-external-gwp_asan" />
+  <project path="external/hamcrest" name="TinkerBoard-Android/rockchip-android-external-hamcrest" />
+  <project path="external/harfbuzz_ng" name="TinkerBoard-Android/rockchip-android-external-harfbuzz_ng" />
+  <project path="external/hyphenation-patterns" name="TinkerBoard-Android/rockchip-android-external-hyphenation-patterns" />
+  <project path="external/iamf_tools" name="TinkerBoard-Android/rockchip-android-external-iamf_tools" />
+  <project path="external/icing" name="TinkerBoard-Android/rockchip-android-external-icing" />
+  <project path="external/icu" name="TinkerBoard-Android/rockchip-android-external-icu" />
+  <project path="external/igt-gpu-tools" name="TinkerBoard-Android/rockchip-android-external-igt-gpu-tools" />
+  <project path="external/image_io" name="TinkerBoard-Android/rockchip-android-external-image_io" />
+  <project path="external/ims" name="TinkerBoard-Android/rockchip-android-external-ims" />
+  <project path="external/intel-media-driver" name="TinkerBoard-Android/rockchip-android-external-intel-media-driver" />
+  <project path="external/iperf3" name="TinkerBoard-Android/rockchip-android-external-iperf3" />
+  <project path="external/iproute2" name="TinkerBoard-Android/rockchip-android-external-iproute2" />
+  <project path="external/iptables" name="TinkerBoard-Android/rockchip-android-external-iptables" />
+  <project path="external/iputils" name="TinkerBoard-Android/rockchip-android-external-iputils" />
+  <project path="external/iw" name="TinkerBoard-Android/rockchip-android-external-iw" />
+  <project path="external/jackson-annotations" name="TinkerBoard-Android/rockchip-android-external-jackson-annotations" />
+  <project path="external/jackson-core" name="TinkerBoard-Android/rockchip-android-external-jackson-core" />
+  <project path="external/jackson-databind" name="TinkerBoard-Android/rockchip-android-external-jackson-databind" />
+  <project path="external/jacoco" name="TinkerBoard-Android/rockchip-android-external-jacoco" />
+  <project path="external/jakarta.inject" name="TinkerBoard-Android/rockchip-android-external-jakarta.inject" />
+  <project path="external/jarjar" name="TinkerBoard-Android/rockchip-android-external-jarjar" />
+  <project path="external/javaparser" name="TinkerBoard-Android/rockchip-android-external-javaparser" />
+  <project path="external/javapoet" name="TinkerBoard-Android/rockchip-android-external-javapoet" />
+  <project path="external/javasqlite" name="TinkerBoard-Android/rockchip-android-external-javasqlite" />
+  <project path="external/javassist" name="TinkerBoard-Android/rockchip-android-external-javassist" />
+  <project path="external/jazzer-api" name="TinkerBoard-Android/rockchip-android-external-jazzer-api" />
+  <project path="external/jcommander" name="TinkerBoard-Android/rockchip-android-external-jcommander" />
+  <project path="external/jemalloc_new" name="TinkerBoard-Android/rockchip-android-external-jemalloc_new" />
+  <project path="external/jetpack-camera-app" name="TinkerBoard-Android/rockchip-android-external-jetpack-camera-app" />
+  <project path="external/jimfs" name="TinkerBoard-Android/rockchip-android-external-jimfs" />
+  <project path="external/jline" name="TinkerBoard-Android/rockchip-android-external-jline" />
+  <project path="external/jsilver" name="TinkerBoard-Android/rockchip-android-external-jsilver" />
+  <project path="external/jsmn" name="TinkerBoard-Android/rockchip-android-external-jsmn" />
+  <project path="external/json-schema-validator" name="TinkerBoard-Android/rockchip-android-external-json-schema-validator" />
+  <project path="external/jsoncpp" name="TinkerBoard-Android/rockchip-android-external-jsoncpp" />
+  <project path="external/jsoup" name="TinkerBoard-Android/rockchip-android-external-jsoup" />
+  <project path="external/jspecify" name="TinkerBoard-Android/rockchip-android-external-jspecify" />
+  <project path="external/jsr305" name="TinkerBoard-Android/rockchip-android-external-jsr305" />
+  <project path="external/jsr330" name="TinkerBoard-Android/rockchip-android-external-jsr330" />
+  <project path="external/junit" name="TinkerBoard-Android/rockchip-android-external-junit" />
+  <project path="external/junit-params" name="TinkerBoard-Android/rockchip-android-external-junit-params" />
+  <project path="external/kernel-headers" name="TinkerBoard-Android/rockchip-android-external-kernel-headers" />
+  <project path="external/kmod" name="TinkerBoard-Android/rockchip-android-external-kmod" />
+  <project path="external/kotlin-compose-compiler" name="TinkerBoard-Android/rockchip-android-external-kotlin-compose-compiler" />
+  <project path="external/kotlin.metadata" name="TinkerBoard-Android/rockchip-android-external-kotlin.metadata" />
+  <project path="external/kotlinc" name="TinkerBoard-Android/rockchip-android-external-kotlinc" />
+  <project path="external/kotlinpoet" name="TinkerBoard-Android/rockchip-android-external-kotlinpoet" />
+  <project path="external/kotlinx.atomicfu" name="TinkerBoard-Android/rockchip-android-external-kotlinx.atomicfu" />
+  <project path="external/kotlinx.coroutines" name="TinkerBoard-Android/rockchip-android-external-kotlinx.coroutines" />
+  <project path="external/kotlinx.metadata" name="TinkerBoard-Android/rockchip-android-external-kotlinx.metadata" />
+  <project path="external/kotlinx.serialization" name="TinkerBoard-Android/rockchip-android-external-kotlinx.serialization" />
+  <project path="external/ksoap2" name="TinkerBoard-Android/rockchip-android-external-ksoap2" />
+  <project path="external/ksp" name="TinkerBoard-Android/rockchip-android-external-ksp" />
+  <project path="external/ktfmt" name="TinkerBoard-Android/rockchip-android-external-ktfmt" />
+  <project path="external/leakcanary2" name="TinkerBoard-Android/rockchip-android-external-leakcanary2" />
+  <project path="external/leveldb" name="TinkerBoard-Android/rockchip-android-external-leveldb" />
+  <project path="external/libaom" name="TinkerBoard-Android/rockchip-android-external-libaom" />
+  <project path="external/libavc" name="TinkerBoard-Android/rockchip-android-external-libavc" />
+  <project path="external/libbackup" name="TinkerBoard-Android/rockchip-android-external-libbackup" />
+  <project path="external/libbpf" name="TinkerBoard-Android/rockchip-android-external-libbpf" />
+  <project path="external/libbrillo" name="TinkerBoard-Android/rockchip-android-external-libbrillo" />
+  <project path="external/libcap" name="TinkerBoard-Android/rockchip-android-external-libcap" />
+  <project path="external/libcap-ng" name="TinkerBoard-Android/rockchip-android-external-libcap-ng" />
+  <project path="external/libchrome" name="TinkerBoard-Android/rockchip-android-external-libchrome" />
+  <project path="external/libchrome-gestures" name="TinkerBoard-Android/rockchip-android-external-libchrome-gestures" />
+  <project path="external/libconfig" name="TinkerBoard-Android/rockchip-android-external-libconfig" />
+  <project path="external/libcups" name="TinkerBoard-Android/rockchip-android-external-libcups" />
+  <project path="external/libcxx" name="TinkerBoard-Android/rockchip-android-external-libcxx" />
+  <project path="external/libcxxabi" name="TinkerBoard-Android/rockchip-android-external-libcxxabi" />
+  <project path="external/libdav1d" name="TinkerBoard-Android/rockchip-android-external-libdav1d" />
+  <project path="external/libdisplay-info" name="TinkerBoard-Android/rockchip-android-external-libdisplay-info" />
+  <project path="external/libdivsufsort" name="TinkerBoard-Android/rockchip-android-external-libdivsufsort" />
+  <project path="external/libdrm" name="TinkerBoard-Android/rockchip-android-external-libdrm" />
+  <project path="external/libepoxy" name="TinkerBoard-Android/rockchip-android-external-libepoxy" />
+  <project path="external/libese" name="TinkerBoard-Android/rockchip-android-external-libese" />
+  <project path="external/libevent" name="TinkerBoard-Android/rockchip-android-external-libevent" />
+  <project path="external/libexif" name="TinkerBoard-Android/rockchip-android-external-libexif" />
+  <project path="external/libffi" name="TinkerBoard-Android/rockchip-android-external-libffi" />
+  <project path="external/libfuse" name="TinkerBoard-Android/rockchip-android-external-libfuse" />
+  <project path="external/libgav1" name="TinkerBoard-Android/rockchip-android-external-libgav1" />
+  <project path="external/libgsm" name="TinkerBoard-Android/rockchip-android-external-libgsm" />
+  <project path="external/libhevc" name="TinkerBoard-Android/rockchip-android-external-libhevc" />
+  <project path="external/libjpeg-turbo" name="TinkerBoard-Android/rockchip-android-external-libjpeg-turbo" />
+  <project path="external/libkmsxx" name="TinkerBoard-Android/rockchip-android-external-libkmsxx" />
+  <project path="external/liblc3" name="TinkerBoard-Android/rockchip-android-external-liblc3" />
+  <project path="external/libldac" name="TinkerBoard-Android/rockchip-android-external-libldac" />
+  <project path="external/libmonet" name="TinkerBoard-Android/rockchip-android-external-libmonet" />
+  <project path="external/libmpeg2" name="TinkerBoard-Android/rockchip-android-external-libmpeg2" />
+  <project path="external/libnetfilter_conntrack" name="TinkerBoard-Android/rockchip-android-external-libnetfilter_conntrack" />
+  <project path="external/libnfnetlink" name="TinkerBoard-Android/rockchip-android-external-libnfnetlink" />
+  <project path="external/libnl" name="TinkerBoard-Android/rockchip-android-external-libnl" />
+  <project path="external/libogg" name="TinkerBoard-Android/rockchip-android-external-libogg" />
+  <project path="external/libopenapv" name="TinkerBoard-Android/rockchip-android-external-libopenapv" />
+  <project path="external/libopus" name="TinkerBoard-Android/rockchip-android-external-libopus" />
+  <project path="external/libpalmrejection" name="TinkerBoard-Android/rockchip-android-external-libpalmrejection" />
+  <project path="external/libpcap" name="TinkerBoard-Android/rockchip-android-external-libpcap" />
+  <project path="external/libpciaccess" name="TinkerBoard-Android/rockchip-android-external-libpciaccess" />
+  <project path="external/libphonenumber" name="TinkerBoard-Android/rockchip-android-external-libphonenumber" />
+  <project path="external/libpng" name="TinkerBoard-Android/rockchip-android-external-libpng" />
+  <project path="external/libprotobuf-mutator" name="TinkerBoard-Android/rockchip-android-external-libprotobuf-mutator" />
+  <project path="external/libsrtp2" name="TinkerBoard-Android/rockchip-android-external-libsrtp2" />
+  <project path="external/libtextclassifier" name="TinkerBoard-Android/rockchip-android-external-libtextclassifier" />
+  <project path="external/libtraceevent" name="TinkerBoard-Android/rockchip-android-external-libtraceevent" />
+  <project path="external/libtracefs" name="TinkerBoard-Android/rockchip-android-external-libtracefs" />
+  <project path="external/libultrahdr" name="TinkerBoard-Android/rockchip-android-external-libultrahdr" />
+  <project path="external/liburing" name="TinkerBoard-Android/rockchip-android-external-liburing" />
+  <project path="external/libusb" name="TinkerBoard-Android/rockchip-android-external-libusb" />
+  <project path="external/libutf" name="TinkerBoard-Android/rockchip-android-external-libutf" />
+  <project path="external/libva" name="TinkerBoard-Android/rockchip-android-external-libva" />
+  <project path="external/libva-utils" name="TinkerBoard-Android/rockchip-android-external-libva-utils" />
+  <project path="external/libvpx" name="TinkerBoard-Android/rockchip-android-external-libvpx" />
+  <project path="external/libwebm" name="TinkerBoard-Android/rockchip-android-external-libwebm" />
+  <project path="external/libwebsockets" name="TinkerBoard-Android/rockchip-android-external-libwebsockets" />
+  <project path="external/libxaac" name="TinkerBoard-Android/rockchip-android-external-libxaac" />
+  <project path="external/libxkbcommon" name="TinkerBoard-Android/rockchip-android-external-libxkbcommon" />
+  <project path="external/libxml2" name="TinkerBoard-Android/rockchip-android-external-libxml2" />
+  <project path="external/libyuv" name="TinkerBoard-Android/rockchip-android-external-libyuv" />
+  <project path="external/licenseclassifier" name="TinkerBoard-Android/rockchip-android-external-licenseclassifier" />
+  <project path="external/linux-firmware" name="TinkerBoard-Android/rockchip-android-external-linux-firmware" />
+  <project path="external/linux-kselftest" name="platform/external/linux-kselftest" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/llvm" name="TinkerBoard-Android/rockchip-android-external-llvm" />
+  <project path="external/llvm-libc" name="TinkerBoard-Android/rockchip-android-external-llvm-libc" />
+  <project path="external/lottie" name="TinkerBoard-Android/rockchip-android-external-lottie" />
+  <project path="external/ltp" name="TinkerBoard-Android/rockchip-android-external-ltp" />
+  <project path="external/lua" name="TinkerBoard-Android/rockchip-android-external-lua" />
+  <project path="external/lz4" name="TinkerBoard-Android/rockchip-android-external-lz4" />
+  <project path="external/lzma" name="TinkerBoard-Android/rockchip-android-external-lzma" />
+  <project path="external/marisa-trie" name="TinkerBoard-Android/rockchip-android-external-marisa-trie" />
+  <project path="external/mbedtls" name="TinkerBoard-Android/rockchip-android-external-mbedtls" />
+  <project path="external/mdnsresponder" name="TinkerBoard-Android/rockchip-android-external-mdnsresponder" />
+  <project path="external/mesa3d" name="TinkerBoard-Android/rockchip-android-external-mesa3d" />
+  <project path="external/mime-support" name="TinkerBoard-Android/rockchip-android-external-mime-support" />
+  <project path="external/minigbm" name="TinkerBoard-Android/rockchip-android-external-minigbm" />
+  <project path="external/minijail" name="TinkerBoard-Android/rockchip-android-external-minijail" />
+  <project path="external/mksh" name="TinkerBoard-Android/rockchip-android-external-mksh" />
+  <project path="external/ml_dtypes" name="TinkerBoard-Android/rockchip-android-external-ml_dtypes" />
+  <project path="external/mobile-data-download" name="TinkerBoard-Android/rockchip-android-external-mobile-data-download" />
+  <project path="external/mobly-bundled-snippets" name="TinkerBoard-Android/rockchip-android-external-mobly-bundled-snippets" />
+  <project path="external/mobly-snippet-lib" name="TinkerBoard-Android/rockchip-android-external-mobly-snippet-lib" />
+  <project path="external/mockftpserver" name="TinkerBoard-Android/rockchip-android-external-mockftpserver" />
+  <project path="external/mockito" name="TinkerBoard-Android/rockchip-android-external-mockito" />
+  <project path="external/mockito-kotlin" name="TinkerBoard-Android/rockchip-android-external-mockito-kotlin" />
+  <project path="external/mockwebserver" name="TinkerBoard-Android/rockchip-android-external-mockwebserver" />
+  <project path="external/modp_b64" name="TinkerBoard-Android/rockchip-android-external-modp_b64" />
+  <project path="external/moshi" name="TinkerBoard-Android/rockchip-android-external-moshi" />
+  <project path="external/mp4parser" name="TinkerBoard-Android/rockchip-android-external-mp4parser" />
+  <project path="external/mpdecimal" name="TinkerBoard-Android/rockchip-android-external-mpdecimal" />
+  <project path="external/ms-tpm-20-ref" name="TinkerBoard-Android/rockchip-android-external-ms-tpm-20-ref" />
+  <project path="external/mtools" name="TinkerBoard-Android/rockchip-android-external-mtools" />
+  <project path="external/musl" name="TinkerBoard-Android/rockchip-android-external-musl" />
+  <project path="external/nanohttpd" name="TinkerBoard-Android/rockchip-android-external-nanohttpd" />
+  <project path="external/nanopb-c" name="TinkerBoard-Android/rockchip-android-external-nanopb-c" />
+  <project path="external/naver-fonts" name="TinkerBoard-Android/rockchip-android-external-naver-fonts" />
+  <project path="external/neon_2_sse" name="TinkerBoard-Android/rockchip-android-external-neon_2_sse" />
+  <project path="external/neven" name="TinkerBoard-Android/rockchip-android-external-neven" />
+  <project path="external/newfs_msdos" name="TinkerBoard-Android/rockchip-android-external-newfs_msdos" />
+  <project path="external/nist-pkits" name="TinkerBoard-Android/rockchip-android-external-nist-pkits" />
+  <project path="external/nist-sip" name="TinkerBoard-Android/rockchip-android-external-nist-sip" />
+  <project path="external/nos/host/generic" name="TinkerBoard-Android/rockchip-android-external-nos-host-generic" />
+  <project path="external/noto-fonts" name="TinkerBoard-Android/rockchip-android-external-noto-fonts" />
+  <project path="external/ntfs-3g" name="TinkerBoard-Android/rockchip-android-external-ntfs-3g" />
+  <project path="external/nullaway" name="TinkerBoard-Android/rockchip-android-external-nullaway" />
+  <project path="external/oauth" name="TinkerBoard-Android/rockchip-android-external-oauth" />
+  <project path="external/obex" name="TinkerBoard-Android/rockchip-android-external-obex" />
+  <project path="external/objenesis" name="TinkerBoard-Android/rockchip-android-external-objenesis" />
+  <project path="external/oboe" name="TinkerBoard-Android/rockchip-android-external-oboe" />
+  <project path="external/obstack" name="TinkerBoard-Android/rockchip-android-external-obstack" />
+  <project path="external/oj-libjdwp" name="TinkerBoard-Android/rockchip-android-external-oj-libjdwp" />
+  <project path="external/okhttp" name="TinkerBoard-Android/rockchip-android-external-okhttp" />
+  <project path="external/okio" name="TinkerBoard-Android/rockchip-android-external-okio" />
+  <project path="external/one-true-awk" name="TinkerBoard-Android/rockchip-android-external-one-true-awk" />
+  <project path="external/open-dice" name="TinkerBoard-Android/rockchip-android-external-open-dice" />
+  <project path="external/opencensus-java" name="TinkerBoard-Android/rockchip-android-external-opencensus-java" />
+  <project path="external/openscreen" name="TinkerBoard-Android/rockchip-android-external-openscreen" />
+  <project path="external/openthread" name="TinkerBoard-Android/rockchip-android-external-openthread" />
+  <project path="external/openwrt-prebuilts" name="TinkerBoard-Android/rockchip-android-external-openwrt-prebuilts" />
+  <project path="external/ot-br-posix" name="TinkerBoard-Android/rockchip-android-external-ot-br-posix" />
+  <project path="external/ow2-asm" name="TinkerBoard-Android/rockchip-android-external-ow2-asm" />
+  <project path="external/owasp/java-encoder" name="TinkerBoard-Android/rockchip-android-external-owasp-java-encoder" />
+  <project path="external/owasp/sanitizer" name="TinkerBoard-Android/rockchip-android-external-owasp-sanitizer" />
+  <project path="external/pandora/avatar" name="TinkerBoard-Android/rockchip-android-external-pandora-avatar" />
+  <project path="external/pandora/bt-test-interfaces" name="TinkerBoard-Android/rockchip-android-external-pandora-bt-test-interfaces" />
+  <project path="external/pandora/mmi2grpc" name="TinkerBoard-Android/rockchip-android-external-pandora-mmi2grpc" />
+  <project path="external/parameter-framework" name="TinkerBoard-Android/rockchip-android-external-parameter-framework" />
+  <project path="external/pciutils" name="TinkerBoard-Android/rockchip-android-external-pciutils" />
+  <project path="external/pcre" name="TinkerBoard-Android/rockchip-android-external-pcre" />
+  <project path="external/pdfium" name="TinkerBoard-Android/rockchip-android-external-pdfium" />
+  <project path="external/perfetto" name="TinkerBoard-Android/rockchip-android-external-perfetto" />
+  <project path="external/perfmark" name="TinkerBoard-Android/rockchip-android-external-perfmark" />
+  <project path="external/pffft" name="TinkerBoard-Android/rockchip-android-external-pffft" />
+  <project path="external/piex" name="TinkerBoard-Android/rockchip-android-external-piex" />
+  <project path="external/pigweed" name="TinkerBoard-Android/rockchip-android-external-pigweed" />
+  <project path="external/ply" name="TinkerBoard-Android/rockchip-android-external-ply" />
+  <project path="external/private-join-and-compute" name="TinkerBoard-Android/rockchip-android-external-private-join-and-compute" />
+  <project path="external/protobuf" name="TinkerBoard-Android/rockchip-android-external-protobuf" />
+  <project path="external/pthreadpool" name="TinkerBoard-Android/rockchip-android-external-pthreadpool" />
+  <project path="external/puffin" name="TinkerBoard-Android/rockchip-android-external-puffin" />
+  <project path="external/python/absl-py" name="TinkerBoard-Android/rockchip-android-external-python-absl-py" />
+  <project path="external/python/apitools" name="TinkerBoard-Android/rockchip-android-external-python-apitools" />
+  <project path="external/python/asn1crypto" name="TinkerBoard-Android/rockchip-android-external-python-asn1crypto" />
+  <project path="external/python/bumble" name="TinkerBoard-Android/rockchip-android-external-python-bumble" />
+  <project path="external/python/cachetools" name="TinkerBoard-Android/rockchip-android-external-python-cachetools" />
+  <project path="external/python/cpython3" name="TinkerBoard-Android/rockchip-android-external-python-cpython3" />
+  <project path="external/python/dateutil" name="TinkerBoard-Android/rockchip-android-external-python-dateutil" />
+  <project path="external/python/enum34" name="TinkerBoard-Android/rockchip-android-external-python-enum34" />
+  <project path="external/python/google-api-python-client" name="TinkerBoard-Android/rockchip-android-external-python-google-api-python-client" />
+  <project path="external/python/google-auth-library-python" name="platform/external/python/google-auth-library-python" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/python/httplib2" name="TinkerBoard-Android/rockchip-android-external-python-httplib2" />
+  <project path="external/python/ipaddress" name="TinkerBoard-Android/rockchip-android-external-python-ipaddress" />
+  <project path="external/python/jinja" name="TinkerBoard-Android/rockchip-android-external-python-jinja" />
+  <project path="external/python/mako" name="TinkerBoard-Android/rockchip-android-external-python-mako" />
+  <project path="external/python/markupsafe" name="TinkerBoard-Android/rockchip-android-external-python-markupsafe" />
+  <project path="external/python/mobly" name="TinkerBoard-Android/rockchip-android-external-python-mobly" />
+  <project path="external/python/oauth2client" name="TinkerBoard-Android/rockchip-android-external-python-oauth2client" />
+  <project path="external/python/parse_type" name="TinkerBoard-Android/rockchip-android-external-python-parse_type" />
+  <project path="external/python/portpicker" name="TinkerBoard-Android/rockchip-android-external-python-portpicker" />
+  <project path="external/python/pyasn1" name="TinkerBoard-Android/rockchip-android-external-python-pyasn1" />
+  <project path="external/python/pyasn1-modules" name="TinkerBoard-Android/rockchip-android-external-python-pyasn1-modules" />
+  <project path="external/python/pycparser" name="TinkerBoard-Android/rockchip-android-external-python-pycparser" />
+  <project path="external/python/pyee" name="TinkerBoard-Android/rockchip-android-external-python-pyee" />
+  <project path="external/python/pyfakefs" name="TinkerBoard-Android/rockchip-android-external-python-pyfakefs" />
+  <project path="external/python/pyserial" name="TinkerBoard-Android/rockchip-android-external-python-pyserial" />
+  <project path="external/python/python-api-core" name="TinkerBoard-Android/rockchip-android-external-python-python-api-core" />
+  <project path="external/python/pyyaml" name="TinkerBoard-Android/rockchip-android-external-python-pyyaml" />
+  <project path="external/python/rsa" name="TinkerBoard-Android/rockchip-android-external-python-rsa" />
+  <project path="external/python/six" name="TinkerBoard-Android/rockchip-android-external-python-six" />
+  <project path="external/python/timeout-decorator" name="TinkerBoard-Android/rockchip-android-external-python-timeout-decorator" />
+  <project path="external/python/typing" name="TinkerBoard-Android/rockchip-android-external-python-typing" />
+  <project path="external/python/typing_extensions" name="TinkerBoard-Android/rockchip-android-external-python-typing_extensions" />
+  <project path="external/python/uritemplates" name="TinkerBoard-Android/rockchip-android-external-python-uritemplates" />
+  <project path="external/python/watchdog" name="TinkerBoard-Android/rockchip-android-external-python-watchdog" />
+  <project path="external/pytorch" name="TinkerBoard-Android/rockchip-android-external-pytorch" />
+  <project path="external/rappor" name="TinkerBoard-Android/rockchip-android-external-rappor" />
+  <project path="external/regex-re2" name="TinkerBoard-Android/rockchip-android-external-regex-re2" />
+  <project path="external/renderscript-intrinsics-replacement-toolkit" name="TinkerBoard-Android/rockchip-android-external-renderscript-intrinsics-replacement-toolkit" />
+  <project path="external/replicaisland" name="TinkerBoard-Android/rockchip-android-external-replicaisland" />
+  <project path="external/rmi4utils" name="TinkerBoard-Android/rockchip-android-external-rmi4utils" />
+  <project path="external/rnnoise" name="TinkerBoard-Android/rockchip-android-external-rnnoise" />
+  <project path="external/robolectric" name="TinkerBoard-Android/rockchip-android-external-robolectric" />
+  <project path="external/roboto-flex-fonts" name="TinkerBoard-Android/rockchip-android-external-roboto-flex-fonts" />
+  <project path="external/roboto-fonts" name="TinkerBoard-Android/rockchip-android-external-roboto-fonts" />
+  <project path="external/rootdev" name="TinkerBoard-Android/rockchip-android-external-rootdev" />
+  <project path="external/rust/android-crates-io" name="TinkerBoard-Android/rockchip-android-external-rust-android-crates-io" />
+  <project path="external/rust/autocxx" name="TinkerBoard-Android/rockchip-android-external-rust-autocxx" />
+  <project path="external/rust/beto-rust" name="TinkerBoard-Android/rockchip-android-external-rust-beto-rust" />
+  <project path="external/rust/crabbyavif" name="TinkerBoard-Android/rockchip-android-external-rust-crabbyavif" />
+  <project path="external/rust/crates/openssl" name="TinkerBoard-Android/rockchip-android-external-rust-crates-openssl" />
+  <project path="external/rust/crates/v4l2r" name="TinkerBoard-Android/rockchip-android-external-rust-crates-v4l2r" />
+  <project path="external/rust/crates/vhost-device-vsock" name="TinkerBoard-Android/rockchip-android-external-rust-crates-vhost-device-vsock" />
+  <project path="external/rust/cros-libva" name="TinkerBoard-Android/rockchip-android-external-rust-cros-libva" />
+  <project path="external/rust/cxx" name="TinkerBoard-Android/rockchip-android-external-rust-cxx" />
+  <project path="external/rust/pica" name="TinkerBoard-Android/rockchip-android-external-rust-pica" />
+  <project path="external/ruy" name="TinkerBoard-Android/rockchip-android-external-ruy" />
+  <project path="external/s2-geometry-library-java" name="TinkerBoard-Android/rockchip-android-external-s2-geometry-library-java" />
+  <project path="external/sandboxed-api" name="TinkerBoard-Android/rockchip-android-external-sandboxed-api" />
+  <project path="external/scapy" name="TinkerBoard-Android/rockchip-android-external-scapy" />
+  <project path="external/scrypt" name="TinkerBoard-Android/rockchip-android-external-scrypt" />
+  <project path="external/scudo" name="TinkerBoard-Android/rockchip-android-external-scudo" />
+  <project path="external/sdk-platform-java" name="TinkerBoard-Android/rockchip-android-external-sdk-platform-java" />
+  <project path="external/sdv/vsomeip" name="TinkerBoard-Android/rockchip-android-external-sdv-vsomeip" />
+  <project path="external/seccomp-tests" name="TinkerBoard-Android/rockchip-android-external-seccomp-tests" />
+  <project path="external/selinux" name="TinkerBoard-Android/rockchip-android-external-selinux" />
+  <project path="external/setfilters" name="TinkerBoard-Android/rockchip-android-external-setfilters" />
+  <project path="external/setupcompat" name="TinkerBoard-Android/rockchip-android-external-setupcompat" />
+  <project path="external/setupdesign" name="TinkerBoard-Android/rockchip-android-external-setupdesign" />
+  <project path="external/sg3_utils" name="TinkerBoard-Android/rockchip-android-external-sg3_utils" />
+  <project path="external/shaderc/spirv-headers" name="TinkerBoard-Android/rockchip-android-external-shaderc-spirv-headers" />
+  <project path="external/shflags" name="TinkerBoard-Android/rockchip-android-external-shflags" />
+  <project path="external/skia" name="TinkerBoard-Android/rockchip-android-external-skia" />
+  <project path="external/sl4a" name="TinkerBoard-Android/rockchip-android-external-sl4a" />
+  <project path="external/slf4j" name="TinkerBoard-Android/rockchip-android-external-slf4j" />
+  <project path="external/snakeyaml" name="TinkerBoard-Android/rockchip-android-external-snakeyaml" />
+  <project path="external/sonic" name="TinkerBoard-Android/rockchip-android-external-sonic" />
+  <project path="external/sonivox" name="TinkerBoard-Android/rockchip-android-external-sonivox" />
+  <project path="external/spdx-tools" name="TinkerBoard-Android/rockchip-android-external-spdx-tools" />
+  <project path="external/speex" name="TinkerBoard-Android/rockchip-android-external-speex" />
+  <project path="external/sqlite" name="TinkerBoard-Android/rockchip-android-external-sqlite" />
+  <project path="external/squashfs-tools" name="TinkerBoard-Android/rockchip-android-external-squashfs-tools" />
+  <project path="external/starlark-go" name="TinkerBoard-Android/rockchip-android-external-starlark-go" />
+  <project path="external/stg" name="TinkerBoard-Android/rockchip-android-external-stg" />
+  <project path="external/strace" name="TinkerBoard-Android/rockchip-android-external-strace" />
+  <project path="external/stressapptest" name="TinkerBoard-Android/rockchip-android-external-stressapptest" />
+  <project path="external/subsampling-scale-image-view" name="platform/external/subsampling-scale-image-view" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/swiftshader" name="platform/external/swiftshader" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/tagsoup" name="TinkerBoard-Android/rockchip-android-external-tagsoup" />
+  <project path="external/tcpdump" name="TinkerBoard-Android/rockchip-android-external-tcpdump" />
+  <project path="external/tensorflow" name="TinkerBoard-Android/rockchip-android-external-tensorflow" />
+  <project path="external/testng" name="TinkerBoard-Android/rockchip-android-external-testng" />
+  <project path="external/tflite-support" name="TinkerBoard-Android/rockchip-android-external-tflite-support" />
+  <project path="external/threetenbp" name="TinkerBoard-Android/rockchip-android-external-threetenbp" />
+  <project path="external/timezone-boundary-builder" name="platform/external/timezone-boundary-builder" clone-depth="2" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/tink" name="TinkerBoard-Android/rockchip-android-external-tink" />
+  <project path="external/tink-java" name="platform/external/tink-java" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="external/tinyalsa" name="TinkerBoard-Android/rockchip-android-external-tinyalsa" />
+  <project path="external/tinyalsa_new" name="TinkerBoard-Android/rockchip-android-external-tinyalsa_new" />
+  <project path="external/tinycompress" name="TinkerBoard-Android/rockchip-android-external-tinycompress" />
+  <project path="external/tinyxml2" name="TinkerBoard-Android/rockchip-android-external-tinyxml2" />
+  <project path="external/toolchain-utils" name="TinkerBoard-Android/rockchip-android-external-toolchain-utils" />
+  <project path="external/toybox" name="TinkerBoard-Android/rockchip-android-external-toybox" />
+  <project path="external/tpm2-tss" name="TinkerBoard-Android/rockchip-android-external-tpm2-tss" />
+  <project path="external/trace-cmd" name="TinkerBoard-Android/rockchip-android-external-trace-cmd" />
+  <project path="external/tremolo" name="TinkerBoard-Android/rockchip-android-external-tremolo" />
+  <project path="external/truth" name="TinkerBoard-Android/rockchip-android-external-truth" />
+  <project path="external/turbine" name="TinkerBoard-Android/rockchip-android-external-turbine" />
+  <project path="external/ublksrv" name="TinkerBoard-Android/rockchip-android-external-ublksrv" />
+  <project path="external/unicode" name="TinkerBoard-Android/rockchip-android-external-unicode" />
+  <project path="external/usb-ids" name="TinkerBoard-Android/rockchip-android-external-usb-ids" />
+  <project path="external/uwb" name="TinkerBoard-Android/rockchip-android-external-uwb" />
+  <project path="external/v4l2_codec2" name="TinkerBoard-Android/rockchip-android-external-v4l2_codec2" />
+  <project path="external/vboot_reference" name="TinkerBoard-Android/rockchip-android-external-vboot_reference" />
+  <project path="external/virglrenderer" name="TinkerBoard-Android/rockchip-android-external-virglrenderer" />
+  <project path="external/virtio-media" name="TinkerBoard-Android/rockchip-android-external-virtio-media" />
+  <project path="external/vixl" name="TinkerBoard-Android/rockchip-android-external-vixl" />
+  <project path="external/vogar" name="TinkerBoard-Android/rockchip-android-external-vogar" />
+  <project path="external/volley" name="TinkerBoard-Android/rockchip-android-external-volley" />
+  <project path="external/vulkan-headers" name="TinkerBoard-Android/rockchip-android-external-vulkan-headers" />
+  <project path="external/vulkan-validation-layers" name="TinkerBoard-Android/rockchip-android-external-vulkan-validation-layers" />
+  <project path="external/walt" name="TinkerBoard-Android/rockchip-android-external-walt" />
+  <project path="external/wayland" name="TinkerBoard-Android/rockchip-android-external-wayland" />
+  <project path="external/wayland-protocols" name="TinkerBoard-Android/rockchip-android-external-wayland-protocols" />
+  <project path="external/webp" name="TinkerBoard-Android/rockchip-android-external-webp" />
+  <project path="external/webrtc" name="TinkerBoard-Android/rockchip-android-external-webrtc" />
+  <project path="external/wmediumd" name="TinkerBoard-Android/rockchip-android-external-wmediumd" />
+  <project path="external/wpa_supplicant_8" name="TinkerBoard-Android/rockchip-android-external-wpa_supplicant_8" />
+  <project path="external/wuffs-mirror-release-c" name="TinkerBoard-Android/rockchip-android-external-wuffs-mirror-release-c" />
+  <project path="external/wycheproof" name="TinkerBoard-Android/rockchip-android-external-wycheproof" />
+  <project path="external/xmp_toolkit" name="TinkerBoard-Android/rockchip-android-external-xmp_toolkit" />
+  <project path="external/xz-embedded" name="TinkerBoard-Android/rockchip-android-external-xz-embedded" />
+  <project path="external/xz-java" name="TinkerBoard-Android/rockchip-android-external-xz-java" />
+  <project path="external/yapf" name="TinkerBoard-Android/rockchip-android-external-yapf" />
+  <project path="external/zlib" name="TinkerBoard-Android/rockchip-android-external-zlib" />
+  <project path="external/zopfli" name="TinkerBoard-Android/rockchip-android-external-zopfli" />
+  <project path="external/zstd" name="TinkerBoard-Android/rockchip-android-external-zstd" />
+  <project path="external/zucchini" name="TinkerBoard-Android/rockchip-android-external-zucchini" />
+  <project path="external/zxing" name="TinkerBoard-Android/rockchip-android-external-zxing" />
+  <project path="frameworks/av" name="TinkerBoard-Android/rockchip-android-frameworks-av" />
+  <project path="frameworks/base" name="TinkerBoard-Android/rockchip-android-frameworks-base" />
+  <project path="frameworks/compile/libbcc" name="TinkerBoard-Android/rockchip-android-frameworks-compile-libbcc" />
+  <project path="frameworks/compile/mclinker" name="TinkerBoard-Android/rockchip-android-frameworks-compile-mclinker" />
+  <project path="frameworks/compile/slang" name="TinkerBoard-Android/rockchip-android-frameworks-compile-slang" />
+  <project path="frameworks/ex" name="TinkerBoard-Android/rockchip-android-frameworks-ex" />
+  <project path="frameworks/hardware/interfaces" name="TinkerBoard-Android/rockchip-android-frameworks-hardware-interfaces" />
+  <project path="frameworks/layoutlib" name="TinkerBoard-Android/rockchip-android-frameworks-layoutlib" />
+  <project path="frameworks/libs/binary_translation" name="TinkerBoard-Android/rockchip-android-frameworks-libs-binary_translation" />
+  <project path="frameworks/libs/gsma_services" name="TinkerBoard-Android/rockchip-android-frameworks-libs-gsma_services" />
+  <project path="frameworks/libs/modules-utils" name="TinkerBoard-Android/rockchip-android-frameworks-libs-modules-utils" />
+  <project path="frameworks/libs/native_bridge_support" name="TinkerBoard-Android/rockchip-android-frameworks-libs-native_bridge_support" />
+  <project path="frameworks/libs/service_entitlement" name="TinkerBoard-Android/rockchip-android-frameworks-libs-service_entitlement" />
+  <project path="frameworks/libs/systemui" name="TinkerBoard-Android/rockchip-android-frameworks-libs-systemui" />
+  <project path="frameworks/minikin" name="TinkerBoard-Android/rockchip-android-frameworks-minikin" />
+  <project path="frameworks/multidex" name="TinkerBoard-Android/rockchip-android-frameworks-multidex" />
+  <project path="frameworks/native" name="TinkerBoard-Android/rockchip-android-frameworks-native" />
+  <project path="frameworks/opt/bitmap" name="TinkerBoard-Android/rockchip-android-frameworks-opt-bitmap" />
+  <project path="frameworks/opt/calendar" name="TinkerBoard-Android/rockchip-android-frameworks-opt-calendar" />
+  <project path="frameworks/opt/car/services" name="TinkerBoard-Android/rockchip-android-frameworks-opt-car-services" />
+  <project path="frameworks/opt/car/setupwizard" name="TinkerBoard-Android/rockchip-android-frameworks-opt-car-setupwizard" />
+  <project path="frameworks/opt/chips" name="TinkerBoard-Android/rockchip-android-frameworks-opt-chips" />
+  <project path="frameworks/opt/colorpicker" name="TinkerBoard-Android/rockchip-android-frameworks-opt-colorpicker" />
+  <project path="frameworks/opt/localepicker" name="TinkerBoard-Android/rockchip-android-frameworks-opt-localepicker" />
+  <project path="frameworks/opt/net/ims" name="TinkerBoard-Android/rockchip-android-frameworks-opt-net-ims" />
+  <project path="frameworks/opt/net/voip" name="TinkerBoard-Android/rockchip-android-frameworks-opt-net-voip" />
+  <project path="frameworks/opt/net/wifi" name="TinkerBoard-Android/rockchip-android-frameworks-opt-net-wifi" />
+  <project path="frameworks/opt/photoviewer" name="TinkerBoard-Android/rockchip-android-frameworks-opt-photoviewer" />
+  <project path="frameworks/opt/setupwizard" name="TinkerBoard-Android/rockchip-android-frameworks-opt-setupwizard" />
+  <project path="frameworks/opt/telephony" name="TinkerBoard-Android/rockchip-android-frameworks-opt-telephony" />
+  <project path="frameworks/opt/timezonepicker" name="TinkerBoard-Android/rockchip-android-frameworks-opt-timezonepicker" />
+  <project path="frameworks/opt/tv/tvsystem" name="TinkerBoard-Android/rockchip-android-frameworks-opt-tv-tvsystem" />
+  <project path="frameworks/opt/vcard" name="TinkerBoard-Android/rockchip-android-frameworks-opt-vcard" />
+  <project path="frameworks/proto_logging" name="TinkerBoard-Android/rockchip-android-frameworks-proto_logging" />
+  <project path="frameworks/rs" name="TinkerBoard-Android/rockchip-android-frameworks-rs" />
+  <project path="frameworks/wilhelm" name="TinkerBoard-Android/rockchip-android-frameworks-wilhelm" />
+  <project path="hardware/broadcom/libbt" name="TinkerBoard-Android/rockchip-android-hardware-broadcom-libbt" />
+  <project path="hardware/broadcom/wlan" name="TinkerBoard-Android/rockchip-android-hardware-broadcom-wlan" />
+  <project path="hardware/google/aemu" name="TinkerBoard-Android/rockchip-android-hardware-google-aemu" />
+  <project path="hardware/google/apf" name="TinkerBoard-Android/rockchip-android-hardware-google-apf" />
+  <project path="hardware/google/av" name="TinkerBoard-Android/rockchip-android-hardware-google-av" />
+  <project path="hardware/google/camera" name="TinkerBoard-Android/rockchip-android-hardware-google-camera" />
+  <project path="hardware/google/gfxstream" name="TinkerBoard-Android/rockchip-android-hardware-google-gfxstream" />
+  <project path="hardware/google/interfaces" name="TinkerBoard-Android/rockchip-android-hardware-google-interfaces" />
+  <project path="hardware/google/pixel" name="TinkerBoard-Android/rockchip-android-hardware-google-pixel" />
+  <project path="hardware/google/pixel-sepolicy" name="TinkerBoard-Android/rockchip-android-hardware-google-pixel-sepolicy" />
+  <project path="hardware/interfaces" name="TinkerBoard-Android/rockchip-android-hardware-interfaces" />
+  <project path="hardware/invensense" name="TinkerBoard-Android/rockchip-android-hardware-invensense" />
+  <project path="hardware/libhardware" name="TinkerBoard-Android/rockchip-android-hardware-libhardware" />
+  <project path="hardware/libhardware_legacy" name="TinkerBoard-Android/rockchip-android-hardware-libhardware_legacy" />
+  <project path="hardware/nxp/keymint" name="TinkerBoard-Android/rockchip-android-hardware-nxp-keymint" />
+  <project path="hardware/nxp/nfc" name="TinkerBoard-Android/rockchip-android-hardware-nxp-nfc" />
+  <project path="hardware/nxp/secure_element" name="TinkerBoard-Android/rockchip-android-hardware-nxp-secure_element" />
+  <project path="hardware/nxp/weaver" name="TinkerBoard-Android/rockchip-android-hardware-nxp-weaver" />
+  <project path="hardware/qcom/wlan" name="TinkerBoard-Android/rockchip-android-hardware-qcom-wlan" />
+  <project path="hardware/ril" name="TinkerBoard-Android/rockchip-android-hardware-ril" />
+  <project path="hardware/rockchip/libhardware_rockchip" name="TinkerBoard-Android/rockchip-android-hardware-rk35-libhardware_rockchip" />
+  <project path="hardware/rockchip/librga" name="TinkerBoard-Android/rockchip-android-linux-rga" />
+  <project path="hardware/samsung/nfc" name="TinkerBoard-Android/rockchip-android-hardware-samsung-nfc" />
+  <project path="hardware/st/nfc" name="TinkerBoard-Android/rockchip-android-hardware-st-nfc" />
+  <project path="hardware/st/secure_element" name="TinkerBoard-Android/rockchip-android-hardware-st-secure_element" />
+  <project path="hardware/st/secure_element2" name="TinkerBoard-Android/rockchip-android-hardware-st-secure_element2" />
+  <project path="hardware/ti/am57x" name="TinkerBoard-Android/rockchip-android-hardware-ti-am57x" />
+  <project path="kernel/configs" name="TinkerBoard-Android/rockchip-android-kernel-configs" />
+  <project path="kernel/tests" name="TinkerBoard-Android/rockchip-android-kernel-tests" />
+  <project path="libcore" name="TinkerBoard-Android/rockchip-android-libcore" />
+  <project path="libnativehelper" name="TinkerBoard-Android/rockchip-android-libnativehelper" />
+  <project path="packages/apps/AvatarPicker" name="TinkerBoard-Android/rockchip-android-packages-apps-AvatarPicker" />
+  <project path="packages/apps/BasicSmsReceiver" name="TinkerBoard-Android/rockchip-android-packages-apps-BasicSmsReceiver" />
+  <project path="packages/apps/Browser2" name="TinkerBoard-Android/rockchip-android-packages-apps-Browser2" />
+  <project path="packages/apps/Calendar" name="TinkerBoard-Android/rockchip-android-packages-apps-Calendar" />
+  <project path="packages/apps/Camera2" name="TinkerBoard-Android/rockchip-android-packages-apps-Camera2" />
+  <project path="packages/apps/Car/CalendarPrebuilt" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-CalendarPrebuilt" />
+  <project path="packages/apps/Car/Cluster" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-Cluster" />
+  <project path="packages/apps/Car/DataSubscriptionReference" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-DataSubscriptionReference" />
+  <project path="packages/apps/Car/DebuggingRestrictionController" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-DebuggingRestrictionController" />
+  <project path="packages/apps/Car/DialerPrebuilt" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-DialerPrebuilt" />
+  <project path="packages/apps/Car/DriverUIPrebuilt" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-DriverUIPrebuilt" />
+  <project path="packages/apps/Car/LatinIME" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-LatinIME" />
+  <project path="packages/apps/Car/Launcher" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-Launcher" />
+  <project path="packages/apps/Car/LinkViewer" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-LinkViewer" />
+  <project path="packages/apps/Car/LocalMediaPlayer" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-LocalMediaPlayer" />
+  <project path="packages/apps/Car/MediaPrebuilt" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-MediaPrebuilt" />
+  <project path="packages/apps/Car/MessengerPrebuilt" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-MessengerPrebuilt" />
+  <project path="packages/apps/Car/Notification" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-Notification" />
+  <project path="packages/apps/Car/Provision" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-Provision" />
+  <project path="packages/apps/Car/RadioPrebuilt" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-RadioPrebuilt" />
+  <project path="packages/apps/Car/References" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-References" />
+  <project path="packages/apps/Car/RotaryController" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-RotaryController" />
+  <project path="packages/apps/Car/RotaryImePrebuilt" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-RotaryImePrebuilt" />
+  <project path="packages/apps/Car/Settings" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-Settings" />
+  <project path="packages/apps/Car/SettingsIntelligence" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-SettingsIntelligence" />
+  <project path="packages/apps/Car/SystemUI" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-SystemUI" />
+  <project path="packages/apps/Car/SystemUpdater" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-SystemUpdater" />
+  <project path="packages/apps/Car/Templates" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-Templates" />
+  <project path="packages/apps/Car/VoiceControl" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-VoiceControl" />
+  <project path="packages/apps/Car/systemlibs" name="TinkerBoard-Android/rockchip-android-packages-apps-Car-systemlibs" />
+  <project path="packages/apps/CarrierConfig" name="TinkerBoard-Android/rockchip-android-packages-apps-CarrierConfig" />
+  <project path="packages/apps/CellBroadcastReceiver" name="TinkerBoard-Android/rockchip-android-packages-apps-CellBroadcastReceiver" />
+  <project path="packages/apps/CertInstaller" name="TinkerBoard-Android/rockchip-android-packages-apps-CertInstaller" />
+  <project path="packages/apps/Contacts" name="TinkerBoard-Android/rockchip-android-packages-apps-Contacts" />
+  <project path="packages/apps/DeskClock" name="TinkerBoard-Android/rockchip-android-packages-apps-DeskClock" />
+  <project path="packages/apps/DevCamera" name="TinkerBoard-Android/rockchip-android-packages-apps-DevCamera" />
+  <project path="packages/apps/DeviceDiagnostics" name="TinkerBoard-Android/rockchip-android-packages-apps-DeviceDiagnostics" />
+  <project path="packages/apps/Dialer" name="TinkerBoard-Android/rockchip-android-packages-apps-Dialer" />
+  <project path="packages/apps/DisplayAdjust" name="TinkerBoard-Android/rockchip-android-packages-apps-DisplayAdjust" />
+  <project path="packages/apps/DocumentsUI" name="TinkerBoard-Android/rockchip-android-packages-apps-DocumentsUI" />
+  <project path="packages/apps/EmergencyInfo" name="TinkerBoard-Android/rockchip-android-packages-apps-EmergencyInfo" />
+  <project path="packages/apps/ExactCalculator" name="TinkerBoard-Android/rockchip-android-packages-apps-ExactCalculator" />
+  <project path="packages/apps/Gallery" name="TinkerBoard-Android/rockchip-android-packages-apps-Gallery" />
+  <project path="packages/apps/Gallery2" name="TinkerBoard-Android/rockchip-android-packages-apps-Gallery2" />
+  <project path="packages/apps/HTMLViewer" name="TinkerBoard-Android/rockchip-android-packages-apps-HTMLViewer" />
+  <project path="packages/apps/ImsServiceEntitlement" name="TinkerBoard-Android/rockchip-android-packages-apps-ImsServiceEntitlement" />
+  <project path="packages/apps/KeyChain" name="TinkerBoard-Android/rockchip-android-packages-apps-KeyChain" />
+  <project path="packages/apps/Launcher3" name="TinkerBoard-Android/rockchip-android-packages-apps-Launcher3" />
+  <project path="packages/apps/LegacyCamera" name="TinkerBoard-Android/rockchip-android-packages-apps-LegacyCamera" />
+  <project path="packages/apps/ManagedProvisioning" name="platform/packages/apps/ManagedProvisioning" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="packages/apps/Messaging" name="TinkerBoard-Android/rockchip-android-packages-apps-Messaging" />
+  <project path="packages/apps/Multiuser" name="TinkerBoard-Android/rockchip-android-packages-apps-Multiuser" />
+  <project path="packages/apps/Music" name="TinkerBoard-Android/rockchip-android-packages-apps-Music" />
+  <project path="packages/apps/MusicFX" name="TinkerBoard-Android/rockchip-android-packages-apps-MusicFX" />
+  <project path="packages/apps/OnDeviceAppPrediction" name="TinkerBoard-Android/rockchip-android-packages-apps-OnDeviceAppPrediction" />
+  <project path="packages/apps/PhoneCommon" name="TinkerBoard-Android/rockchip-android-packages-apps-PhoneCommon" />
+  <project path="packages/apps/PrivateSpace" name="TinkerBoard-Android/rockchip-android-packages-apps-PrivateSpace" />
+  <project path="packages/apps/Protips" name="TinkerBoard-Android/rockchip-android-packages-apps-Protips" />
+  <project path="packages/apps/Provision" name="TinkerBoard-Android/rockchip-android-packages-apps-Provision" />
+  <project path="packages/apps/QuickAccessWallet" name="TinkerBoard-Android/rockchip-android-packages-apps-QuickAccessWallet" />
+  <project path="packages/apps/QuickSearchBox" name="TinkerBoard-Android/rockchip-android-packages-apps-QuickSearchBox" />
+  <project path="packages/apps/RKCamera" name="TinkerBoard-Android/rockchip-android-RKCamera" />
+  <project path="packages/apps/RkAuth" name="TinkerBoard-Android/rockchip-android-apps-RkAuth" />
+  <project path="packages/apps/SafetyRegulatoryInfo" name="TinkerBoard-Android/rockchip-android-packages-apps-SafetyRegulatoryInfo" />
+  <project path="packages/apps/SampleLocationAttribution" name="TinkerBoard-Android/rockchip-android-packages-apps-SampleLocationAttribution" />
+  <project path="packages/apps/SecureElement" name="TinkerBoard-Android/rockchip-android-packages-apps-SecureElement" />
+  <project path="packages/apps/Settings" name="TinkerBoard-Android/rockchip-android-packages-apps-Settings" />
+  <project path="packages/apps/SettingsIntelligence" name="TinkerBoard-Android/rockchip-android-packages-apps-SettingsIntelligence" />
+  <project path="packages/apps/SoundRecorder" name="TinkerBoard-Android/rockchip-android-packages-apps-SoundRecorder" />
+  <project path="packages/apps/SpareParts" name="TinkerBoard-Android/rockchip-android-packages-apps-SpareParts" />
+  <project path="packages/apps/Stk" name="TinkerBoard-Android/rockchip-android-packages-apps-Stk" />
+  <project path="packages/apps/StorageManager" name="TinkerBoard-Android/rockchip-android-packages-apps-StorageManager" />
+  <project path="packages/apps/SystemUIGo" name="TinkerBoard-Android/rockchip-android-packages-apps-SystemUIGo" />
+  <project path="packages/apps/TV" name="TinkerBoard-Android/rockchip-android-packages-apps-TV" />
+  <project path="packages/apps/Tag" name="TinkerBoard-Android/rockchip-android-packages-apps-Tag" />
+  <project path="packages/apps/Test/connectivity" name="TinkerBoard-Android/rockchip-android-packages-apps-Test-connectivity" />
+  <project path="packages/apps/ThemePicker" name="TinkerBoard-Android/rockchip-android-packages-apps-ThemePicker" />
+  <project path="packages/apps/Traceur" name="TinkerBoard-Android/rockchip-android-packages-apps-Traceur" />
+  <project path="packages/apps/TvFeedbackConsent" name="TinkerBoard-Android/rockchip-android-packages-apps-TvFeedbackConsent" />
+  <project path="packages/apps/TvSettings" name="TinkerBoard-Android/rockchip-android-packages-apps-TvSettings" />
+  <project path="packages/apps/TvSystemUI" name="TinkerBoard-Android/rockchip-android-packages-apps-TvSystemUI" />
+  <project path="packages/apps/UniversalMediaPlayer" name="TinkerBoard-Android/rockchip-android-packages-apps-UniversalMediaPlayer" />
+  <project path="packages/apps/WallpaperPicker2" name="TinkerBoard-Android/rockchip-android-packages-apps-WallpaperPicker2" />
+  <project path="packages/apps/rkCamera2" name="TinkerBoard-Android/rockchip-android-rkCamera2" />
+  <project path="packages/inputmethods/LatinIME" name="TinkerBoard-Android/rockchip-android-packages-inputmethods-LatinIME" />
+  <project path="packages/inputmethods/LeanbackIME" name="TinkerBoard-Android/rockchip-android-packages-inputmethods-LeanbackIME" />
+  <project path="packages/modules/AdServices" name="TinkerBoard-Android/rockchip-android-packages-modules-AdServices" />
+  <project path="packages/modules/AppSearch" name="TinkerBoard-Android/rockchip-android-packages-modules-AppSearch" />
+  <project path="packages/modules/ArtPrebuilt" name="platform/packages/modules/ArtPrebuilt" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="packages/modules/Bluetooth" name="TinkerBoard-Android/rockchip-android-packages-modules-Bluetooth" />
+  <project path="packages/modules/CaptivePortalLogin" name="TinkerBoard-Android/rockchip-android-packages-modules-CaptivePortalLogin" />
+  <project path="packages/modules/CellBroadcastService" name="TinkerBoard-Android/rockchip-android-packages-modules-CellBroadcastService" />
+  <project path="packages/modules/ConfigInfrastructure" name="TinkerBoard-Android/rockchip-android-packages-modules-ConfigInfrastructure" />
+  <project path="packages/modules/Connectivity" name="TinkerBoard-Android/rockchip-android-packages-modules-Connectivity" />
+  <project path="packages/modules/CrashRecovery" name="TinkerBoard-Android/rockchip-android-packages-modules-CrashRecovery" />
+  <project path="packages/modules/DeviceLock" name="TinkerBoard-Android/rockchip-android-packages-modules-DeviceLock" />
+  <project path="packages/modules/DnsResolver" name="TinkerBoard-Android/rockchip-android-packages-modules-DnsResolver" />
+  <project path="packages/modules/ExtServices" name="TinkerBoard-Android/rockchip-android-packages-modules-ExtServices" />
+  <project path="packages/modules/GeoTZ" name="TinkerBoard-Android/rockchip-android-packages-modules-GeoTZ" />
+  <project path="packages/modules/Gki" name="TinkerBoard-Android/rockchip-android-packages-modules-Gki" />
+  <project path="packages/modules/HealthFitness" name="TinkerBoard-Android/rockchip-android-packages-modules-HealthFitness" />
+  <project path="packages/modules/IPsec" name="TinkerBoard-Android/rockchip-android-packages-modules-IPsec" />
+  <project path="packages/modules/ImsMedia" name="TinkerBoard-Android/rockchip-android-packages-modules-ImsMedia" />
+  <project path="packages/modules/IntentResolver" name="TinkerBoard-Android/rockchip-android-packages-modules-IntentResolver" />
+  <project path="packages/modules/Media" name="TinkerBoard-Android/rockchip-android-packages-modules-Media" />
+  <project path="packages/modules/ModuleMetadata" name="TinkerBoard-Android/rockchip-android-packages-modules-ModuleMetadata" />
+  <project path="packages/modules/NetworkStack" name="TinkerBoard-Android/rockchip-android-packages-modules-NetworkStack" />
+  <project path="packages/modules/NeuralNetworks" name="TinkerBoard-Android/rockchip-android-packages-modules-NeuralNetworks" />
+  <project path="packages/modules/Nfc" name="TinkerBoard-Android/rockchip-android-packages-modules-Nfc" />
+  <project path="packages/modules/OnDevicePersonalization" name="TinkerBoard-Android/rockchip-android-packages-modules-OnDevicePersonalization" />
+  <project path="packages/modules/Permission" name="TinkerBoard-Android/rockchip-android-packages-modules-Permission" />
+  <project path="packages/modules/Profiling" name="TinkerBoard-Android/rockchip-android-packages-modules-Profiling" />
+  <project path="packages/modules/RemoteKeyProvisioning" name="TinkerBoard-Android/rockchip-android-packages-modules-RemoteKeyProvisioning" />
+  <project path="packages/modules/RuntimeI18n" name="TinkerBoard-Android/rockchip-android-packages-modules-RuntimeI18n" />
+  <project path="packages/modules/Scheduling" name="TinkerBoard-Android/rockchip-android-packages-modules-Scheduling" />
+  <project path="packages/modules/SdkExtensions" name="TinkerBoard-Android/rockchip-android-packages-modules-SdkExtensions" />
+  <project path="packages/modules/StatsD" name="TinkerBoard-Android/rockchip-android-packages-modules-StatsD" />
+  <project path="packages/modules/Telephony" name="TinkerBoard-Android/rockchip-android-packages-modules-Telephony" />
+  <project path="packages/modules/ThreadNetwork" name="TinkerBoard-Android/rockchip-android-packages-modules-ThreadNetwork" />
+  <project path="packages/modules/UprobeStats" name="TinkerBoard-Android/rockchip-android-packages-modules-UprobeStats" />
+  <project path="packages/modules/Uwb" name="TinkerBoard-Android/rockchip-android-packages-modules-Uwb" />
+  <project path="packages/modules/Virtualization" name="TinkerBoard-Android/rockchip-android-packages-modules-Virtualization" />
+  <project path="packages/modules/Wifi" name="TinkerBoard-Android/rockchip-android-packages-modules-Wifi" />
+  <project path="packages/modules/adb" name="TinkerBoard-Android/rockchip-android-packages-modules-adb" />
+  <project path="packages/modules/common" name="TinkerBoard-Android/rockchip-android-packages-modules-common" />
+  <project path="packages/modules/desktop/Serviceability" name="TinkerBoard-Android/rockchip-android-packages-modules-desktop-Serviceability" />
+  <project path="packages/modules/vndk" name="TinkerBoard-Android/rockchip-android-packages-modules-vndk" />
+  <project path="packages/providers/BlockedNumberProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-BlockedNumberProvider" />
+  <project path="packages/providers/BookmarkProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-BookmarkProvider" />
+  <project path="packages/providers/CalendarProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-CalendarProvider" />
+  <project path="packages/providers/CallLogProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-CallLogProvider" />
+  <project path="packages/providers/ContactsKeysProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-ContactsKeysProvider" />
+  <project path="packages/providers/ContactsProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-ContactsProvider" />
+  <project path="packages/providers/DownloadProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-DownloadProvider" />
+  <project path="packages/providers/MediaProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-MediaProvider" />
+  <project path="packages/providers/PartnerBookmarksProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-PartnerBookmarksProvider" />
+  <project path="packages/providers/TelephonyProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-TelephonyProvider" />
+  <project path="packages/providers/TvProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-TvProvider" />
+  <project path="packages/providers/UserDictionaryProvider" name="TinkerBoard-Android/rockchip-android-packages-providers-UserDictionaryProvider" />
+  <project path="packages/screensavers/Basic" name="TinkerBoard-Android/rockchip-android-packages-screensavers-Basic" />
+  <project path="packages/screensavers/PhotoTable" name="TinkerBoard-Android/rockchip-android-packages-screensavers-PhotoTable" />
+  <project path="packages/services/AlternativeNetworkAccess" name="TinkerBoard-Android/rockchip-android-packages-services-AlternativeNetworkAccess" />
+  <project path="packages/services/BuiltInPrintService" name="TinkerBoard-Android/rockchip-android-packages-services-BuiltInPrintService" />
+  <project path="packages/services/Car" name="platform/packages/services/Car" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="packages/services/DeviceAsWebcam" name="TinkerBoard-Android/rockchip-android-packages-services-DeviceAsWebcam" />
+  <project path="packages/services/Iwlan" name="TinkerBoard-Android/rockchip-android-packages-services-Iwlan" />
+  <project path="packages/services/Mms" name="TinkerBoard-Android/rockchip-android-packages-services-Mms" />
+  <project path="packages/services/Mtp" name="TinkerBoard-Android/rockchip-android-packages-services-Mtp" />
+  <project path="packages/services/Telecomm" name="TinkerBoard-Android/rockchip-android-packages-services-Telecomm" />
+  <project path="packages/services/Telephony" name="TinkerBoard-Android/rockchip-android-packages-services-Telephony" />
+  <project path="packages/wallpapers/LivePicker" name="TinkerBoard-Android/rockchip-android-packages-wallpapers-LivePicker" />
+  <project path="pdk" name="TinkerBoard-Android/rockchip-android-pdk" />
+  <project path="platform_testing" name="TinkerBoard-Android/rockchip-android-platform_testing" />
+  <project path="prebuilts/abi-dumps/ndk" name="platform/prebuilts/abi-dumps/ndk" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/abi-dumps/platform" name="platform/prebuilts/abi-dumps/platform" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/abi-dumps/vndk" name="platform/prebuilts/abi-dumps/vndk" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/android-emulator" name="platform/prebuilts/android-emulator" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/asuite" name="platform/prebuilts/asuite" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/bazel/common" name="platform/prebuilts/bazel/common" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/bazel/linux-x86_64" name="platform/prebuilts/bazel/linux-x86_64" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/bundletool" name="platform/prebuilts/bundletool" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/checkcolor" name="platform/prebuilts/checkcolor" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/clang-tools" name="platform/prebuilts/clang-tools" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/cmake/linux-x86" name="platform/prebuilts/cmake/linux-x86" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/cmdline-tools" name="platform/prebuilts/cmdline-tools" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/devtools" name="platform/prebuilts/devtools" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/go/linux-x86" name="platform/prebuilts/go/linux-x86" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/gradle-plugin" name="platform/prebuilts/gradle-plugin" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/jdk/jdk8" name="platform/prebuilts/jdk/jdk8" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/ktlint" name="platform/prebuilts/ktlint" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/manifest-merger" name="platform/prebuilts/manifest-merger" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/maven_repo/bumptech" name="platform/prebuilts/maven_repo/bumptech" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/misc" name="platform/prebuilts/misc" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/AdServices" name="platform/prebuilts/module_sdk/AdServices" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/AppSearch" name="platform/prebuilts/module_sdk/AppSearch" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/Bluetooth" name="platform/prebuilts/module_sdk/Bluetooth" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/ConfigInfrastructure" name="platform/prebuilts/module_sdk/ConfigInfrastructure" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/Connectivity" name="platform/prebuilts/module_sdk/Connectivity" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/CrashRecovery" name="platform/prebuilts/module_sdk/CrashRecovery" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/DeviceLock" name="platform/prebuilts/module_sdk/DeviceLock" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/HealthFitness" name="platform/prebuilts/module_sdk/HealthFitness" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/IPsec" name="platform/prebuilts/module_sdk/IPsec" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/Media" name="platform/prebuilts/module_sdk/Media" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/MediaProvider" name="platform/prebuilts/module_sdk/MediaProvider" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/Nfc" name="platform/prebuilts/module_sdk/Nfc" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/OnDevicePersonalization" name="platform/prebuilts/module_sdk/OnDevicePersonalization" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/Permission" name="platform/prebuilts/module_sdk/Permission" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/Profiling" name="platform/prebuilts/module_sdk/Profiling" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/RemoteKeyProvisioning" name="platform/prebuilts/module_sdk/RemoteKeyProvisioning" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/Scheduling" name="platform/prebuilts/module_sdk/Scheduling" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/SdkExtensions" name="platform/prebuilts/module_sdk/SdkExtensions" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/StatsD" name="platform/prebuilts/module_sdk/StatsD" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/Uwb" name="platform/prebuilts/module_sdk/Uwb" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/Wifi" name="platform/prebuilts/module_sdk/Wifi" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/art" name="platform/prebuilts/module_sdk/art" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/module_sdk/conscrypt" name="platform/prebuilts/module_sdk/conscrypt" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/ndk" name="platform/prebuilts/ndk" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/qemu-kernel" name="platform/prebuilts/qemu-kernel" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/r8" name="platform/prebuilts/r8" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/remoteexecution-client" name="platform/prebuilts/remoteexecution-client" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/runtime" name="platform/prebuilts/runtime" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/rust" name="platform/prebuilts/rust" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/sdk" name="platform/prebuilts/sdk" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/tools" name="platform/prebuilts/tools" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/vndk/v30" name="platform/prebuilts/vndk/v30" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/vndk/v31" name="platform/prebuilts/vndk/v31" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/vndk/v32" name="platform/prebuilts/vndk/v32" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/vndk/v33" name="platform/prebuilts/vndk/v33" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="prebuilts/vndk/v34" name="platform/prebuilts/vndk/v34" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="sdk" name="TinkerBoard-Android/rockchip-android-sdk" />
+  <project path="system/apex" name="TinkerBoard-Android/rockchip-android-system-apex" />
+  <project path="system/authgraph" name="TinkerBoard-Android/rockchip-android-system-authgraph" />
+  <project path="system/bpf" name="TinkerBoard-Android/rockchip-android-system-bpf" />
+  <project path="system/bpfprogs" name="TinkerBoard-Android/rockchip-android-system-bpfprogs" />
+  <project path="system/ca-certificates" name="TinkerBoard-Android/rockchip-android-system-ca-certificates" />
+  <project path="system/chre" name="TinkerBoard-Android/rockchip-android-system-chre" />
+  <project path="system/connectivity/wificond" name="TinkerBoard-Android/rockchip-android-system-connectivity-wificond" />
+  <project path="system/core" name="TinkerBoard-Android/rockchip-android-system-core" />
+  <project path="system/cros-codecs" name="TinkerBoard-Android/rockchip-android-system-cros-codecs" />
+  <project path="system/dmesgd" name="TinkerBoard-Android/rockchip-android-system-dmesgd" />
+  <project path="system/extras" name="TinkerBoard-Android/rockchip-android-system-extras" />
+  <project path="system/gatekeeper" name="TinkerBoard-Android/rockchip-android-system-gatekeeper" />
+  <project path="system/gsid" name="TinkerBoard-Android/rockchip-android-system-gsid" />
+  <project path="system/hardware/interfaces" name="TinkerBoard-Android/rockchip-android-system-hardware-interfaces" />
+  <project path="system/hwservicemanager" name="TinkerBoard-Android/rockchip-android-system-hwservicemanager" />
+  <project path="system/incremental_delivery" name="TinkerBoard-Android/rockchip-android-system-incremental_delivery" />
+  <project path="system/keymaster" name="TinkerBoard-Android/rockchip-android-system-keymaster" />
+  <project path="system/keymint" name="TinkerBoard-Android/rockchip-android-system-keymint" />
+  <project path="system/libartpalette" name="TinkerBoard-Android/rockchip-android-system-libartpalette" />
+  <project path="system/libbase" name="TinkerBoard-Android/rockchip-android-system-libbase" />
+  <project path="system/libcppbor" name="TinkerBoard-Android/rockchip-android-system-libcppbor" />
+  <project path="system/libfmq" name="TinkerBoard-Android/rockchip-android-system-libfmq" />
+  <project path="system/libhidl" name="TinkerBoard-Android/rockchip-android-system-libhidl" />
+  <project path="system/libhwbinder" name="TinkerBoard-Android/rockchip-android-system-libhwbinder" />
+  <project path="system/libprocinfo" name="TinkerBoard-Android/rockchip-android-system-libprocinfo" />
+  <project path="system/librustutils" name="TinkerBoard-Android/rockchip-android-system-librustutils" />
+  <project path="system/libsysprop" name="TinkerBoard-Android/rockchip-android-system-libsysprop" />
+  <project path="system/libufdt" name="TinkerBoard-Android/rockchip-android-system-libufdt" />
+  <project path="system/liburingutils" name="TinkerBoard-Android/rockchip-android-system-liburingutils" />
+  <project path="system/libvintf" name="TinkerBoard-Android/rockchip-android-system-libvintf" />
+  <project path="system/libziparchive" name="TinkerBoard-Android/rockchip-android-system-libziparchive" />
+  <project path="system/linkerconfig" name="TinkerBoard-Android/rockchip-android-system-linkerconfig" />
+  <project path="system/logging" name="TinkerBoard-Android/rockchip-android-system-logging" />
+  <project path="system/media" name="TinkerBoard-Android/rockchip-android-system-media" />
+  <project path="system/memory/libdmabufheap" name="TinkerBoard-Android/rockchip-android-system-memory-libdmabufheap" />
+  <project path="system/memory/libion" name="TinkerBoard-Android/rockchip-android-system-memory-libion" />
+  <project path="system/memory/libmeminfo" name="TinkerBoard-Android/rockchip-android-system-memory-libmeminfo" />
+  <project path="system/memory/libmemtrack" name="TinkerBoard-Android/rockchip-android-system-memory-libmemtrack" />
+  <project path="system/memory/libmemunreachable" name="TinkerBoard-Android/rockchip-android-system-memory-libmemunreachable" />
+  <project path="system/memory/lmkd" name="TinkerBoard-Android/rockchip-android-system-memory-lmkd" />
+  <project path="system/memory/mmd" name="TinkerBoard-Android/rockchip-android-system-memory-mmd" />
+  <project path="system/netd" name="TinkerBoard-Android/rockchip-android-system-netd" />
+  <project path="system/nvram" name="TinkerBoard-Android/rockchip-android-system-nvram" />
+  <project path="system/secretkeeper" name="TinkerBoard-Android/rockchip-android-system-secretkeeper" />
+  <project path="system/secure_element" name="TinkerBoard-Android/rockchip-android-system-secure_element" />
+  <project path="system/security" name="TinkerBoard-Android/rockchip-android-system-security" />
+  <project path="system/see/authmgr" name="TinkerBoard-Android/rockchip-android-system-see-authmgr" />
+  <project path="system/sepolicy" name="TinkerBoard-Android/rockchip-android-system-sepolicy" />
+  <project path="system/server_configurable_flags" name="TinkerBoard-Android/rockchip-android-system-server_configurable_flags" />
+  <project path="system/teeui" name="TinkerBoard-Android/rockchip-android-system-teeui" />
+  <project path="system/testing/gtest_extras" name="TinkerBoard-Android/rockchip-android-system-testing-gtest_extras" />
+  <project path="system/timezone" name="TinkerBoard-Android/rockchip-android-system-timezone" />
+  <project path="system/tools/aidl" name="TinkerBoard-Android/rockchip-android-system-tools-aidl" />
+  <project path="system/tools/hidl" name="TinkerBoard-Android/rockchip-android-system-tools-hidl" />
+  <project path="system/tools/mkbootimg" name="TinkerBoard-Android/rockchip-android-system-tools-mkbootimg" />
+  <project path="system/tools/release_tools" name="TinkerBoard-Android/rockchip-android-system-tools-release_tools">
+    <copyfile src="restore_patches.sh" dest="restore_patches.sh" />
+  </project>
+  <project path="system/tools/sysprop" name="TinkerBoard-Android/rockchip-android-system-tools-sysprop" />
+  <project path="system/tools/xsdc" name="TinkerBoard-Android/rockchip-android-system-tools-xsdc" />
+  <project path="system/unwinding" name="platform/system/unwinding" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="system/update_engine" name="TinkerBoard-Android/rockchip-android-system-update_engine" />
+  <project path="system/usb_info_tools" name="TinkerBoard-Android/rockchip-android-system-usb_info_tools" />
+  <project path="system/vold" name="TinkerBoard-Android/rockchip-android-system-vold" />
+  <project path="system/zygote" name="TinkerBoard-Android/rockchip-android-system-zygote" />
+  <project path="test/app_compat/csuite" name="TinkerBoard-Android/rockchip-android-test-app_compat-csuite" />
+  <project path="test/catbox" name="TinkerBoard-Android/rockchip-android-test-catbox" />
+  <project path="test/cts-root" name="TinkerBoard-Android/rockchip-android-test-cts-root" />
+  <project path="test/dittosuite" name="TinkerBoard-Android/rockchip-android-test-dittosuite" />
+  <project path="test/mlts/benchmark" name="TinkerBoard-Android/rockchip-android-test-mlts-benchmark" />
+  <project path="test/mlts/models" name="TinkerBoard-Android/rockchip-android-test-mlts-models" />
+  <project path="test/mts" name="TinkerBoard-Android/rockchip-android-test-mts" />
+  <project path="test/robolectric-extensions" name="TinkerBoard-Android/rockchip-android-test-robolectric-extensions" />
+  <project path="test/suite_harness" name="TinkerBoard-Android/rockchip-android-test-suite_harness" />
+  <project path="test/vts" name="TinkerBoard-Android/rockchip-android-test-vts" />
+  <project path="test/vts-testcase/hal" name="TinkerBoard-Android/rockchip-android-test-vts-testcase-hal" />
+  <project path="test/vts-testcase/kernel" name="TinkerBoard-Android/rockchip-android-test-vts-testcase-kernel" />
+  <project path="test/vts-testcase/nbu" name="TinkerBoard-Android/rockchip-android-test-vts-testcase-nbu" />
+  <project path="test/vts-testcase/performance" name="TinkerBoard-Android/rockchip-android-test-vts-testcase-performance" />
+  <project path="test/vts-testcase/security" name="TinkerBoard-Android/rockchip-android-test-vts-testcase-security" />
+  <project path="test/vts-testcase/vndk" name="TinkerBoard-Android/rockchip-android-test-vts-testcase-vndk" />
+  <project path="toolchain/pgo-profiles" name="toolchain/pgo-profiles" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="tools/aadevtools" name="TinkerBoard-Android/rockchip-android-tools-aadevtools" />
+  <project path="tools/acloud" name="TinkerBoard-Android/rockchip-android-tools-acloud" />
+  <project path="tools/apifinder" name="TinkerBoard-Android/rockchip-android-tools-apifinder" />
+  <project path="tools/apksig" name="TinkerBoard-Android/rockchip-android-tools-apksig" />
+  <project path="tools/apkzlib" name="TinkerBoard-Android/rockchip-android-tools-apkzlib" />
+  <project path="tools/asuite" name="TinkerBoard-Android/rockchip-android-tools-asuite" />
+  <project path="tools/carrier_settings" name="TinkerBoard-Android/rockchip-android-tools-carrier_settings" />
+  <project path="tools/content_addressed_storage/prebuilts" name="TinkerBoard-Android/rockchip-android-tools-content_addressed_storage-prebuilts" />
+  <project path="tools/currysrc" name="TinkerBoard-Android/rockchip-android-tools-currysrc" />
+  <project path="tools/deviceinfra/prebuilts" name="platform/tools/deviceinfra/prebuilts" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="tools/dexter" name="platform/tools/dexter" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="tools/doc_generation" name="TinkerBoard-Android/rockchip-android-tools-doc_generation" />
+  <project path="tools/external/fat32lib" name="TinkerBoard-Android/rockchip-android-tools-external-fat32lib" />
+  <project path="tools/external_updater" name="TinkerBoard-Android/rockchip-android-tools-external_updater" />
+  <project path="tools/loganalysis" name="TinkerBoard-Android/rockchip-android-tools-loganalysis" />
+  <project path="tools/metalava" name="TinkerBoard-Android/rockchip-android-tools-metalava" />
+  <project path="tools/ndkports" name="TinkerBoard-Android/rockchip-android-tools-ndkports" />
+  <project path="tools/netsim" name="TinkerBoard-Android/rockchip-android-tools-netsim" />
+  <project path="tools/platform-compat" name="TinkerBoard-Android/rockchip-android-tools-platform-compat" />
+  <project path="tools/repohooks" name="TinkerBoard-Android/rockchip-android-tools-repohooks" />
+  <project path="tools/security" name="TinkerBoard-Android/rockchip-android-tools-security" />
+  <project path="tools/test/connectivity" name="TinkerBoard-Android/rockchip-android-tools-test-connectivity" />
+  <project path="tools/test/mobly_extensions" name="TinkerBoard-Android/rockchip-android-tools-test-mobly_extensions" />
+  <project path="tools/test/mobly_snippets" name="TinkerBoard-Android/rockchip-android-tools-test-mobly_snippets" />
+  <project path="tools/test/openhst" name="TinkerBoard-Android/rockchip-android-tools-test-openhst" />
+  <project path="tools/tradefederation/contrib" name="TinkerBoard-Android/rockchip-android-tools-tradefederation-contrib" />
+  <project path="tools/tradefederation/core" name="TinkerBoard-Android/rockchip-android-tools-tradefederation" />
+  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" clone-depth="1" remote="aosp" revision="refs/tags/android-16.0.0_r1" />
+  <project path="tools/treble" name="TinkerBoard-Android/rockchip-android-tools-treble" />
+  <project path="tools/trebuchet" name="TinkerBoard-Android/rockchip-android-tools-trebuchet" />
+  <project path="vendor/rockchip/build/androidmk" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-build" />
+  <project path="vendor/rockchip/build/ssi" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-build-ssi" />
+  <project path="vendor/rockchip/common/vpu" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-common-vpu" />
+  <project path="vendor/rockchip/hardware" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware" />
+  <project path="vendor/rockchip/hardware/interfaces/outputmanager" name="TinkerBoard-Android/rockchip-android-hardware-rk29-outputmanager" />
+  <project path="vendor/rockchip/hardware/interfaces/power_aidl" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-power_aidl" />
+  <project path="vendor/rockchip/hardware/interfaces/rockit" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-rockit" />
+  <project path="vendor/rockchip/hardware/interfaces/tv/input" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-tv_input_aidl" />
+  <project path="vendor/rockchip/hardware/interfaces/vendor_storage" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-vendor_storage" />
+  <project path="vendor/rockchip/platform" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-platform" />
+  <project path="vendor/rockchip/prebuilts" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-prebuilts" />
+</manifest>

@@ -704,8 +704,6 @@
   <project path="packages/apps/Provision" name="TinkerBoard-Android/rockchip-android-packages-apps-Provision" />
   <project path="packages/apps/QuickAccessWallet" name="TinkerBoard-Android/rockchip-android-packages-apps-QuickAccessWallet" />
   <project path="packages/apps/QuickSearchBox" name="TinkerBoard-Android/rockchip-android-packages-apps-QuickSearchBox" />
-  <project path="packages/apps/RKCamera" name="TinkerBoard-Android/rockchip-android-RKCamera" />
-  <project path="packages/apps/RkAuth" name="TinkerBoard-Android/rockchip-android-apps-RkAuth" />
   <project path="packages/apps/SafetyRegulatoryInfo" name="TinkerBoard-Android/rockchip-android-packages-apps-SafetyRegulatoryInfo" />
   <project path="packages/apps/SampleLocationAttribution" name="TinkerBoard-Android/rockchip-android-packages-apps-SampleLocationAttribution" />
   <project path="packages/apps/SecureElement" name="TinkerBoard-Android/rockchip-android-packages-apps-SecureElement" />
@@ -976,10 +974,8 @@
   <project path="vendor/rockchip/common/vpu" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-common-vpu" />
   <project path="vendor/rockchip/hardware" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware" />
   <project path="vendor/rockchip/hardware/interfaces/outputmanager" name="TinkerBoard-Android/rockchip-android-hardware-rk29-outputmanager" />
-  <project path="vendor/rockchip/hardware/interfaces/power_aidl" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-power_aidl" />
   <project path="vendor/rockchip/hardware/interfaces/rockit" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-rockit" />
   <project path="vendor/rockchip/hardware/interfaces/tv/input" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-tv_input_aidl" />
-  <project path="vendor/rockchip/hardware/interfaces/vendor_storage" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-vendor_storage" />
   <project path="vendor/rockchip/platform" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-platform" />
   <project path="vendor/rockchip/prebuilts" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-prebuilts" />
 </manifest>

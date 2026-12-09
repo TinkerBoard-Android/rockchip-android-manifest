@@ -971,6 +971,7 @@
   <project path="tools/trebuchet" name="TinkerBoard-Android/rockchip-android-tools-trebuchet" />
   <project path="vendor/rockchip/build/androidmk" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-build" />
   <project path="vendor/rockchip/build/ssi" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-build-ssi" />
+  <project path="vendor/rockchip/common/apps" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-common-apps" />
   <project path="vendor/rockchip/common/vpu" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-common-vpu" />
   <project path="vendor/rockchip/hardware" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware" />
   <project path="vendor/rockchip/hardware/interfaces/outputmanager" name="TinkerBoard-Android/rockchip-android-hardware-rk29-outputmanager" />

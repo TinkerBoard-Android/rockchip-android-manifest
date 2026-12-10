@@ -17,7 +17,20 @@ repo sync -c -j8
 git -C vendor/rockchip/common/apps lfs pull
 ```
 
-GitHub's free LFS quota is limited; if the download is refused with a quota error, retry later.
+GitHub's free LFS quota is limited.
+
+### Fallback if Git LFS fails (quota exceeded, no git-lfs)
+
+The same file is attached to a GitHub Release. Download it, check the checksum and put it in place:
+
+```sh
+cd vendor/rockchip/common/apps
+curl -L -o Chromium/Chromium.apk https://github.com/TinkerBoard-Android/rockchip-android-vendor-rockchip-common-apps/releases/download/tinker_board_3-android16-1.0.1/Chromium.apk
+echo "921e0d0e2c7509781430f6fee0bb40dc16e820d095e3d6ebda1ca85fb98faa38  Chromium/Chromium.apk" | sha256sum -c -
+```
+
+The file must be exactly 259563749 bytes (not a ~130 byte text pointer). `repo sync` may later report the file as modified;
+that is expected and harmless.
 
 ## Signing key note
 

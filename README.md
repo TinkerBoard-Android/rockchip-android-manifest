@@ -35,6 +35,13 @@ curl -L -o vendor/rockchip/common/apps/Chromium/Chromium.apk \
 echo "921e0d0e2c7509781430f6fee0bb40dc16e820d095e3d6ebda1ca85fb98faa38  vendor/rockchip/common/apps/Chromium/Chromium.apk" | sha256sum -c -
 ```
 
+### AOSP projects replaced by Rockchip/ASUS versions
+`prebuilts/sdk`, `prebuilts/r8` and `kernel/prebuilts/6.1/arm64` differ from the AOSP `android-14.0.0_r27` versions that the
+included `android-14.0.0_r27.xml` provides (for example `prebuilts/sdk` carries the `framework-pdf` / `framework-photopicker`
+API tracking files; without them the Android 14 build stops with "missing tracking files for previously released library versions").
+This manifest removes the AOSP entries and uses TinkerBoard-Android repositories instead. Their history is a single commit
+(identical tree, author and message to the internal tree) because the internal checkouts are shallow.
+
 ### Signing keys
 `hardware/rockchip/rk1820`, `hardware/rockchip/vendor_storage_service` and `vendor/rockchip/hardware/modules/power_ext` contain
 a **public development key set** in their `apex` directories instead of the vendor's original apex signing keys

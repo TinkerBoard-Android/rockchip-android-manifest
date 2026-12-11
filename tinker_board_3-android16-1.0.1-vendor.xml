@@ -1194,8 +1194,15 @@
   <project path="vendor/rockchip/hardware/interfaces/tv" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-tv_input" />
 
   <include name="android-14.0.0_r27.xml" />
+  <!-- Rockchip/ASUS versions of these three differ from AOSP (prebuilts/sdk carries framework-pdf/photopicker API files) -->
+  <remove-project name="kernel/prebuilts/6.1/arm64" />
+  <remove-project name="platform/prebuilts/r8" />
+  <remove-project name="platform/prebuilts/sdk" />
   <project path="hardware/rockchip/rk1820" name="TinkerBoard-Android/rockchip-android-rk1820_update_server" />
   <project path="hardware/rockchip/vendor_storage_service" name="TinkerBoard-Android/rockchip-android-hardware-rockchip-vendor_storage_service" />
   <project path="vendor/rockchip/hardware/interfaces/power_aidl" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-power_aidl" />
   <project path="vendor/rockchip/hardware/modules/power_ext" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-modules-power_ext" />
+  <project path="kernel/prebuilts/6.1/arm64" name="TinkerBoard-Android/rockchip-android-kernel-prebuilts-6.1-arm64" />
+  <project path="prebuilts/r8" name="TinkerBoard-Android/rockchip-android-prebuilts-r8" />
+  <project path="prebuilts/sdk" name="TinkerBoard-Android/rockchip-android-prebuilts-sdk" />
 </manifest>

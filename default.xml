@@ -979,4 +979,9 @@
   <project path="vendor/rockchip/hardware/interfaces/tv/input" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-tv_input_aidl" />
   <project path="vendor/rockchip/platform" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-platform" />
   <project path="vendor/rockchip/prebuilts" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-prebuilts" />
+  <project path="kernel/prebuilts/6.12/arm64" name="kernel/prebuilts/6.12/arm64" clone-depth="1" remote="aosp" revision="0af99653adede9524c7dbb36ba901d22e6266404" upstream="refs/heads/android16-release" />
+  <project path="kernel/prebuilts/6.6/arm64" name="kernel/prebuilts/6.6/arm64" clone-depth="1" remote="aosp" revision="810308806a7a4677f8e4a0d37daa707a0832bbea" upstream="refs/heads/android16-release" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/6.6/arm64" name="kernel/prebuilts/common-modules/virtual-device/6.6/arm64" clone-depth="1" remote="aosp" revision="359e60ac443fdad5440296728485540c4f3ab40f" upstream="refs/heads/android16-release" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/mainline/arm64" name="kernel/prebuilts/common-modules/virtual-device/mainline/arm64" clone-depth="1" remote="aosp" revision="c1b6f17450d64bb1c368b48aae97055563e5043e" upstream="refs/heads/main" />
+  <project path="kernel/prebuilts/6.1/arm64" name="TinkerBoard-Android/rockchip-android-kernel-prebuilts-6.1-arm64" />
 </manifest>

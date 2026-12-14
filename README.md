@@ -24,10 +24,26 @@ Every project is pinned to the tag `tinker_board_3-android16-1.0.1-vendor`.
   Always sync through the tag (the manifest does).
 - Files larger than 100 MB were removed from the history of some repositories (GitHub limit).
 
-### `Chromium.apk`
-`vendor/rockchip/common/apps/Chromium/Chromium.apk` is **not** in this tree (260 MB). It is not needed to produce the vendor
-images for the Android 16 build (Chromium is part of the Android 16 system image and comes from the Android 16 manifest).
-If you build the **complete Android 14 image** from this tree, download it first (same file as the Android 16 one):
+### `Chromium.apk` (placeholder)
+`vendor/rockchip/common/apps/Chromium/Chromium.apk` (260 MB) cannot be hosted on GitHub (100 MB file limit) and is **not** in the
+`vendor/rockchip/common` repository. The module `Chromium` in `vendor/rockchip/common/apps/Chromium/Android.bp` still needs the file to
+exist, otherwise the Android 14 vendor build stops at Soong analysis ("module source path ... Chromium.apk does not exist").
+
+**Only `tinker_board_3-android16-1.0.1-vendor.xml` is affected.** It installs a 687-byte empty placeholder apk
+(`TinkerBoard-Android/rockchip-android-chromium-placeholder`, tag `tinker_board_3-android16-1.0.1-vendor`) with a `<copyfile>`:
+
+```xml
+<project path="vendor/rockchip/common/apps/.chromium-placeholder" name="TinkerBoard-Android/rockchip-android-chromium-placeholder">
+  <copyfile src="Chromium.apk" dest="vendor/rockchip/common/apps/Chromium/Chromium.apk" />
+</project>
+```
+
+- No existing repository and no existing tag was changed; the other manifests in this branch
+  (`tinker_board_3-android14-1.0.*.xml`, `tinker_board_3N-android14-1.0.5.xml`, `default.xml`) do not contain this project.
+- For the **Android 16 build** the placeholder is not part of the final image: the system image (and the real Chromium) comes from the
+  Android 16 tree.
+- If you build the **complete Android 14 image** and need the real Chromium, replace the placeholder after every `repo sync`
+  (the sync overwrites the file):
 
 ```sh
 curl -L -o vendor/rockchip/common/apps/Chromium/Chromium.apk \

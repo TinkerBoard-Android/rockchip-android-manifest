@@ -1185,6 +1185,7 @@
   <project path="tools/trebuchet" name="TinkerBoard-Android/rockchip-android-tools-trebuchet" />
   <project path="u-boot" name="TinkerBoard-Android/rockchip-android-u-boot" />
   <project path="vendor/rockchip/common" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-common" />
+  <project path="vendor/rockchip/common/vpu" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-common-vpu" />
   <project path="vendor/rockchip/hardware" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware" />
   <project path="vendor/rockchip/hardware/interfaces/codec2" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-codec2" />
   <project path="vendor/rockchip/hardware/interfaces/neuralnetworks" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-neuralnetworks" />

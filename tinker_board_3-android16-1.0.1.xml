@@ -975,8 +975,10 @@
   <project path="vendor/rockchip/common/vpu" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-common-vpu" />
   <project path="vendor/rockchip/hardware" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware" />
   <project path="vendor/rockchip/hardware/interfaces/outputmanager" name="TinkerBoard-Android/rockchip-android-hardware-rk29-outputmanager" />
+  <project path="vendor/rockchip/hardware/interfaces/power_aidl" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-power_aidl" />
   <project path="vendor/rockchip/hardware/interfaces/rockit" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-rockit" />
   <project path="vendor/rockchip/hardware/interfaces/tv/input" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-tv_input_aidl" />
+  <project path="vendor/rockchip/hardware/interfaces/vendor_storage" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-vendor_storage" />
   <project path="vendor/rockchip/platform" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-platform" />
   <project path="vendor/rockchip/prebuilts" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-prebuilts" />
   <project path="kernel/prebuilts/6.12/arm64" name="kernel/prebuilts/6.12/arm64" clone-depth="1" remote="aosp" revision="0af99653adede9524c7dbb36ba901d22e6266404" upstream="refs/heads/android16-release" />

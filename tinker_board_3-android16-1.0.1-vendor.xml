@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Android 14 vendor-side sources for the Tinker Board 3 Android 16 build.
+  This is NOT the complete Android 14 release. Chromium.apk is a placeholder (see <notice>).
+-->
 <manifest>
+  <notice>
+    tinker_board_3-android16-1.0.1-vendor.xml: Android 14 vendor-side sources for the Tinker Board 3 Android 16 build only (not the complete Android 14 release).
+    vendor/rockchip/common/apps/Chromium/Chromium.apk is a small placeholder file; the real Chromium comes from the Android 16 tree.
+    Place this tree and the Android 16 tree side by side in the same parent directory.
+    See the Android 16 section of https://github.com/TinkerBoard/TinkerBoard/wiki/Tinker-Board-3-&amp;-3S
+  </notice>
+
   <remote name="github"
           fetch="https://github.com/"
           review="https://github.com/" />

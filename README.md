@@ -32,6 +32,22 @@ echo "921e0d0e2c7509781430f6fee0bb40dc16e820d095e3d6ebda1ca85fb98faa38  Chromium
 The file must be exactly 259563749 bytes (not a ~130 byte text pointer). `repo sync` may later report the file as modified;
 that is expected and harmless.
 
+## Tinker Board 3N (Android 16)
+
+Tinker Board 3N uses its own release manifests (the sources differ from Tinker Board 3 in a few repositories; the branches
+`android16-rockchip-3N` / `android14-rockchip-3N` hold those commits). The steps are the same as above (install git-lfs first,
+place both trees side by side in the same parent directory):
+
+```sh
+# Android 16 tree
+repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android16-rockchip -m tinker_board_3N-android16-1.0.1.xml
+repo sync -c -j8
+
+# Android 14 tree (vendor-side sources)
+repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android14-rockchip -m tinker_board_3N-android16-1.0.1-vendor.xml
+repo sync -c -j8
+```
+
 ## Signing key note
 
 `vendor/rockchip/platform/apex/com.rockchip.fwkservices.*` is a **public development key set** (see `apex/DEV_KEY_README.md`

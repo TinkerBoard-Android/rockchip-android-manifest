@@ -6,15 +6,27 @@ Manifests for Tinker Board Android builds. Branch `android16-rockchip` holds the
 ## Android 16: git-lfs is required
 
 `vendor/rockchip/common/apps` stores `Chromium/Chromium.apk` (about 260 MB) with Git LFS.
-**Install git-lfs before `repo sync`**, otherwise the checkout contains a small text pointer file instead of the apk and the
-build fails.
+Install git-lfs **and pass `--git-lfs` to `repo init`**. By default Repo skips Git LFS files, so the checkout would contain a
+small text pointer file instead of the apk and the build fails.
 
 ```sh
 sudo apt install git-lfs && git lfs install
-repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android16-rockchip -m tinker_board_3-android16-1.0.1.xml
+repo init --git-lfs -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android16-rockchip -m tinker_board_3-android16-1.0.1.xml
 repo sync -c -j8
-# if you synced without git-lfs, fetch the real file afterwards:
-git -C vendor/rockchip/common/apps lfs pull
+ls -l vendor/rockchip/common/apps/Chromium/Chromium.apk   # about 260 MB, not about 130 bytes
+```
+
+Keep `-m` whenever you run `repo init` again. Without it Repo switches back to `default.xml`, which follows the branch tip instead of the release.
+
+If the apk is only a few bytes, the project was checked out without LFS. `repo init --git-lfs` only affects projects that are
+checked out afterwards, so fix the existing one by hand:
+
+```sh
+cd vendor/rockchip/common/apps
+git config --unset-all filter.lfs.smudge
+git config --unset-all filter.lfs.process
+git lfs install --local --force
+git lfs pull
 ```
 
 GitHub's free LFS quota is limited.
